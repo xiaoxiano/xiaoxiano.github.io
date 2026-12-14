@@ -1,20 +1,32 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>博客 on Janus</title><link>https://xiaoxiano.github.io/categories/blog/</link><description>Recent content in 博客 on Janus</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Sat, 03 Jul 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://xiaoxiano.github.io/categories/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>hugo使用stack主题搭建博客及部署</title><link>https://xiaoxiano.github.io/p/hugo-blog/</link><pubDate>Sat, 03 Jul 2021 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/hugo-blog/</guid><description>&lt;h1 id="准备">准备&lt;/h1>
-&lt;p>1.Ubuntu&lt;/p>
+&lt;ol>
+&lt;li>Ubuntu&lt;/li>
+&lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo apt update # 更新
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>2.github账号&lt;/p>
-&lt;p>3.git配置
-默认保存在用户的主目录下的 .gitconfig 文件内&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="2">
+&lt;li>
+&lt;p>github账号&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>git配置（默认保存在用户的主目录下的 .gitconfig 文件内）&lt;/p>
+&lt;/li>
+&lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git config --global user.name &amp;#34;John Doe&amp;#34; # 配置github账号用户名
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git config --global user.email johndoe@example.com # 配置邮箱
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>4.连接github&lt;/p>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys 此为新版
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 此为旧版
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
+&lt;li>连接github&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（新版）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（旧版 ）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制密钥（ubuntu）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">type %USERPROFILE%\.ssh\id_ed25519.pub | clip # 复制密钥（windows powershell）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加密钥&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh -T git@github.com # 验证连接，输入yes
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;a class="link" href="https://docs.github.com/cn/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent" target="_blank" rel="noopener"
 >官方文档&lt;/a>&lt;/p>
-&lt;p>5.git ssh 代理设置&lt;/p>
+&lt;ol start="5">
+&lt;li>git ssh 代理设置&lt;/li>
+&lt;/ol>
 &lt;p>非必要步骤，如果有一天ssh push网速极慢但https push正常，可尝试此操作&lt;/p>
 &lt;p>创建~/.ssh/config 文件：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">Host github.com

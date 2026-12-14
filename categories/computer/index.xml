@@ -1510,18 +1510,19 @@ data-flex-basis="140px"
 &lt;/table></description></item><item><title>VPS 选购</title><link>https://xiaoxiano.github.io/p/vps/</link><pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/vps/</guid><description>&lt;p>购买vps一般需要注意性能、带宽和线路。&lt;/p>
 &lt;ul>
 &lt;li>
-&lt;p>性能是根据自身需要的，一般只需要看内存，跑代理512M足够了（考虑到有邻居还是建议1G），跑业务最好在2G以上。&lt;/p>
+&lt;p>性能是根据自身需要的，一般只需要看内存，跑代理512M足够了（考虑到有邻居还是建议1G），测试、跑业务至少2-4G以上。&lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>带宽只要搜一下商家的测评，注意共享带宽的实际速度、晚高峰速度就行了。&lt;/p>
 &lt;/li>
 &lt;li>
-&lt;p>线路却是一个相对复杂的问题。不仅海内外线路繁多，不同运营商、不同省市的情况也不同，所以最好自己测试（测试方法见下文）。如果不想测，可以去&lt;a class="link" href="https://www.zhujiceping.com/" target="_blank" rel="noopener"
->主机测评网&lt;/a>等网站看测评，或者电信用CN2、联通用AS9929、移动用CMI。&lt;/p>
+&lt;p>线路却是一个相对复杂的问题。不仅海内外线路繁多，不同运营商、不同省市的情况也不同，所以最好自己测试（测试方法见下文）。如果不想测，可参考&lt;a class="link" href="https://www.zhujiceping.com/" target="_blank" rel="noopener"
+>主机测评网&lt;/a>、&lt;a class="link" href="https://www.vpsjyz.com/" target="_blank" rel="noopener"
+>VPS加油站&lt;/a>等网站的测评，或者电信用CN2、联通用AS9929、移动用CMI。&lt;/p>
 &lt;/li>
 &lt;li>
-&lt;p>使用机场最好用IPLC/IEPL线路，几乎不会断连，有名的telegram测评频道&lt;a class="link" href="https://t.me/s/gebaopiCloud" target="_blank" rel="noopener"
->前女友们用过的机场&lt;/a>可以参考。用机场隐私泄露风险较高。&lt;/p>
+&lt;p>使用机场最好用IPLC/IEPL线路，几乎不会断连，可参考&lt;a class="link" href="https://www.ffqla.net/" target="_blank" rel="noopener"
+>翻翻墙&lt;/a>等测评频道。用机场隐私泄露风险较高。&lt;/p>
 &lt;/li>
 &lt;/ul>
 &lt;h1 id="常见线路">常见线路&lt;/h1>
@@ -7716,10 +7717,9 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h1 id="linux">Linux&lt;/h1>
 &lt;h2 id="文件">文件&lt;/h2>
 &lt;ul>
-&lt;li>编辑
-i 键可以对文件进行修改， &lt;code>Esc + :+ wq&lt;/code> 退出并保存修改之后的文件&lt;/li>
+&lt;li>编辑&lt;/li>
 &lt;/ul>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo gedit [~/File] // 编辑
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">vim [~/File] // 编辑
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">touch [File] // 新建文件
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo mv [File] // 移动文件
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">mkdir -p [Folder/a/src] // 新建文件夹
@@ -7729,7 +7729,72 @@ i 键可以对文件进行修改， &lt;code>Esc + :+ wq&lt;/code> 退出并保�
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">su root // 超级管理员权限
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo chmod -R 777 FILE_NAME // 文件权限
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="安装包">安装包&lt;/h2>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>vim&lt;/li>
+&lt;/ul>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>命令&lt;/th>
+&lt;th>作用&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>i&lt;/td>
+&lt;td>编辑模式，Esc键退出编辑模式&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>:wq&lt;/td>
+&lt;td>退出并保存&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>u&lt;/td>
+&lt;td>撤销&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl+r&lt;/td>
+&lt;td>重做&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>yy&lt;/td>
+&lt;td>复制一整行&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>p&lt;/td>
+&lt;td>粘贴&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>dd&lt;/td>
+&lt;td>剪切一整行&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>:%s/word1/word2/g&lt;/td>
+&lt;td>把所有 word1 替换为 word2&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>移动命令&lt;/td>
+&lt;td>-&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>gg&lt;/td>
+&lt;td>跳转到文件开头&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>G&lt;/td>
+&lt;td>跳转到文件末尾&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl + f&lt;/td>
+&lt;td>向下移动一页&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl + b&lt;/td>
+&lt;td>向上移动一页&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="安装包">安装包&lt;/h2>
 &lt;ul>
 &lt;li>apt&lt;/li>
 &lt;/ul>

@@ -1008,7 +1008,7 @@ data-flex-basis="240px"
 &lt;li>挂载网盘：点击AListLite右上角&lt;code>+&lt;/code>号，选择“权限配置”授予全部权限，选择“密码设置”修改密码，点击下方“登录”输入账号admin和密码，点击下方“管理”，打开菜单栏选择“存储”，添加挂载的网盘如115网盘，填写挂载路径&lt;code>/115&lt;/code>，添加“cookie”。&lt;/li>
 &lt;li>复制cookie：via浏览器打开&lt;a class="link" href="https://greasyfork.org/zh-CN" target="_blank" rel="noopener"
 >greasy fork&lt;/a>网站，搜索“115不大助手”并安装脚本，浏览器设置为桌面模式，打开官网115.com，右上角点击“扫码获取cookie”，点击“开始”并使用115生活扫码，然后回到浏览器复制cookie粘贴到AListLite。挂载成功后点击右上角&lt;code>+&lt;/code>号，选择“远程访问”查看服务地址。&lt;/li>
-&lt;li>quest2中打开SKYBOX，在本地网络添加WebDAV，填写地址&lt;code>http://[IP]:5244/dav&lt;/code>，进入“全局设置”，“并发加载”选择off。&lt;/li>
+&lt;li>quest2中打开SKYBOX，在本地网络添加WebDAV，填写地址&lt;code>http://[查看WIFI IP]:5244/dav&lt;/code>，进入“全局设置”，“并发加载”选择off。&lt;/li>
 &lt;li>完成，如果以后cookie失效需要再次获取。&lt;/li>
 &lt;/ol>
 &lt;ul>

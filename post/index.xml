@@ -5941,18 +5941,19 @@ data-flex-basis="140px"
 &lt;p>系统设置-&amp;gt;语言与输入法-&amp;gt;添加输入法,找到&amp;quot;中文双拼输入法&amp;quot;添加并选择启用输入。&lt;/p></description></item><item><title>VPS 选购</title><link>https://xiaoxiano.github.io/p/vps/</link><pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/vps/</guid><description>&lt;p>购买vps一般需要注意性能、带宽和线路。&lt;/p>
 &lt;ul>
 &lt;li>
-&lt;p>性能是根据自身需要的，一般只需要看内存，跑代理512M足够了（考虑到有邻居还是建议1G），跑业务最好在2G以上。&lt;/p>
+&lt;p>性能是根据自身需要的，一般只需要看内存，跑代理512M足够了（考虑到有邻居还是建议1G），测试、跑业务至少2-4G以上。&lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>带宽只要搜一下商家的测评，注意共享带宽的实际速度、晚高峰速度就行了。&lt;/p>
 &lt;/li>
 &lt;li>
-&lt;p>线路却是一个相对复杂的问题。不仅海内外线路繁多，不同运营商、不同省市的情况也不同，所以最好自己测试（测试方法见下文）。如果不想测，可以去&lt;a class="link" href="https://www.zhujiceping.com/" target="_blank" rel="noopener"
->主机测评网&lt;/a>等网站看测评，或者电信用CN2、联通用AS9929、移动用CMI。&lt;/p>
+&lt;p>线路却是一个相对复杂的问题。不仅海内外线路繁多，不同运营商、不同省市的情况也不同，所以最好自己测试（测试方法见下文）。如果不想测，可参考&lt;a class="link" href="https://www.zhujiceping.com/" target="_blank" rel="noopener"
+>主机测评网&lt;/a>、&lt;a class="link" href="https://www.vpsjyz.com/" target="_blank" rel="noopener"
+>VPS加油站&lt;/a>等网站的测评，或者电信用CN2、联通用AS9929、移动用CMI。&lt;/p>
 &lt;/li>
 &lt;li>
-&lt;p>使用机场最好用IPLC/IEPL线路，几乎不会断连，有名的telegram测评频道&lt;a class="link" href="https://t.me/s/gebaopiCloud" target="_blank" rel="noopener"
->前女友们用过的机场&lt;/a>可以参考。用机场隐私泄露风险较高。&lt;/p>
+&lt;p>使用机场最好用IPLC/IEPL线路，几乎不会断连，可参考&lt;a class="link" href="https://www.ffqla.net/" target="_blank" rel="noopener"
+>翻翻墙&lt;/a>等测评频道。用机场隐私泄露风险较高。&lt;/p>
 &lt;/li>
 &lt;/ul>
 &lt;h1 id="常见线路">常见线路&lt;/h1>
@@ -7960,7 +7961,7 @@ data-flex-basis="240px"
 &lt;li>挂载网盘：点击AListLite右上角&lt;code>+&lt;/code>号，选择“权限配置”授予全部权限，选择“密码设置”修改密码，点击下方“登录”输入账号admin和密码，点击下方“管理”，打开菜单栏选择“存储”，添加挂载的网盘如115网盘，填写挂载路径&lt;code>/115&lt;/code>，添加“cookie”。&lt;/li>
 &lt;li>复制cookie：via浏览器打开&lt;a class="link" href="https://greasyfork.org/zh-CN" target="_blank" rel="noopener"
 >greasy fork&lt;/a>网站，搜索“115不大助手”并安装脚本，浏览器设置为桌面模式，打开官网115.com，右上角点击“扫码获取cookie”，点击“开始”并使用115生活扫码，然后回到浏览器复制cookie粘贴到AListLite。挂载成功后点击右上角&lt;code>+&lt;/code>号，选择“远程访问”查看服务地址。&lt;/li>
-&lt;li>quest2中打开SKYBOX，在本地网络添加WebDAV，填写地址&lt;code>http://[IP]:5244/dav&lt;/code>，进入“全局设置”，“并发加载”选择off。&lt;/li>
+&lt;li>quest2中打开SKYBOX，在本地网络添加WebDAV，填写地址&lt;code>http://[查看WIFI IP]:5244/dav&lt;/code>，进入“全局设置”，“并发加载”选择off。&lt;/li>
 &lt;li>完成，如果以后cookie失效需要再次获取。&lt;/li>
 &lt;/ol>
 &lt;ul>
@@ -12981,10 +12982,9 @@ data-flex-basis="323px"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h1 id="linux">Linux&lt;/h1>
 &lt;h2 id="文件">文件&lt;/h2>
 &lt;ul>
-&lt;li>编辑
-i 键可以对文件进行修改， &lt;code>Esc + :+ wq&lt;/code> 退出并保存修改之后的文件&lt;/li>
+&lt;li>编辑&lt;/li>
 &lt;/ul>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo gedit [~/File] // 编辑
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">vim [~/File] // 编辑
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">touch [File] // 新建文件
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo mv [File] // 移动文件
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">mkdir -p [Folder/a/src] // 新建文件夹
@@ -12994,7 +12994,72 @@ i 键可以对文件进行修改， &lt;code>Esc + :+ wq&lt;/code> 退出并保�
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">su root // 超级管理员权限
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo chmod -R 777 FILE_NAME // 文件权限
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="安装包">安装包&lt;/h2>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>vim&lt;/li>
+&lt;/ul>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>命令&lt;/th>
+&lt;th>作用&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>i&lt;/td>
+&lt;td>编辑模式，Esc键退出编辑模式&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>:wq&lt;/td>
+&lt;td>退出并保存&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>u&lt;/td>
+&lt;td>撤销&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl+r&lt;/td>
+&lt;td>重做&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>yy&lt;/td>
+&lt;td>复制一整行&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>p&lt;/td>
+&lt;td>粘贴&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>dd&lt;/td>
+&lt;td>剪切一整行&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>:%s/word1/word2/g&lt;/td>
+&lt;td>把所有 word1 替换为 word2&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>移动命令&lt;/td>
+&lt;td>-&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>gg&lt;/td>
+&lt;td>跳转到文件开头&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>G&lt;/td>
+&lt;td>跳转到文件末尾&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl + f&lt;/td>
+&lt;td>向下移动一页&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Ctrl + b&lt;/td>
+&lt;td>向上移动一页&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="安装包">安装包&lt;/h2>
 &lt;ul>
 &lt;li>apt&lt;/li>
 &lt;/ul>
@@ -14434,22 +14499,34 @@ data-flex-basis="205px"
 &lt;/ul>
 &lt;/li>
 &lt;/ul></description></item><item><title>hugo使用stack主题搭建博客及部署</title><link>https://xiaoxiano.github.io/p/hugo-blog/</link><pubDate>Sat, 03 Jul 2021 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/hugo-blog/</guid><description>&lt;h1 id="准备">准备&lt;/h1>
-&lt;p>1.Ubuntu&lt;/p>
+&lt;ol>
+&lt;li>Ubuntu&lt;/li>
+&lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo apt update # 更新
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>2.github账号&lt;/p>
-&lt;p>3.git配置
-默认保存在用户的主目录下的 .gitconfig 文件内&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="2">
+&lt;li>
+&lt;p>github账号&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>git配置（默认保存在用户的主目录下的 .gitconfig 文件内）&lt;/p>
+&lt;/li>
+&lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git config --global user.name &amp;#34;John Doe&amp;#34; # 配置github账号用户名
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git config --global user.email johndoe@example.com # 配置邮箱
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>4.连接github&lt;/p>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys 此为新版
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 此为旧版
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
+&lt;li>连接github&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（新版）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（旧版 ）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制密钥（ubuntu）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">type %USERPROFILE%\.ssh\id_ed25519.pub | clip # 复制密钥（windows powershell）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加密钥&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh -T git@github.com # 验证连接，输入yes
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;a class="link" href="https://docs.github.com/cn/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent" target="_blank" rel="noopener"
 >官方文档&lt;/a>&lt;/p>
-&lt;p>5.git ssh 代理设置&lt;/p>
+&lt;ol start="5">
+&lt;li>git ssh 代理设置&lt;/li>
+&lt;/ol>
 &lt;p>非必要步骤，如果有一天ssh push网速极慢但https push正常，可尝试此操作&lt;/p>
 &lt;p>创建~/.ssh/config 文件：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">Host github.com
