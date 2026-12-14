@@ -7658,12 +7658,178 @@ data-flex-basis="236px"
 &lt;/ol></description></item><item><title>常用命令</title><link>https://xiaoxiano.github.io/p/command/</link><pubDate>Thu, 22 Jul 2021 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/command/</guid><description>&lt;h1 id="git">git&lt;/h1>
 &lt;h2 id="git命令">git命令&lt;/h2>
 &lt;p>&lt;a class="link" href="https://training.github.com/downloads/zh_CN/github-git-cheat-sheet/" target="_blank" rel="noopener"
->官网git备忘表&lt;/a>&lt;/p>
-&lt;p>&lt;strong>submodule&lt;/strong>&lt;/p>
+>参考官网git备忘表&lt;/a>&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>分类&lt;/th>
+&lt;th>命令&lt;/th>
+&lt;th>作用说明&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>术语表&lt;/td>
+&lt;td>commit (提交)&lt;/td>
+&lt;td>一个 Git 对象，代表整个仓库快照的哈希值&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>branch (分支)&lt;/td>
+&lt;td>指向某次 commit 的轻型可移动指针&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>clone&lt;/td>
+&lt;td>仓库的本地完整副本，包含所有提交和分支&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>remote (远端)&lt;/td>
+&lt;td>GitHub 上的公共仓库，供团队成员交换修改&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>fork&lt;/td>
+&lt;td>属于另一用户的 GitHub 仓库的独立副本&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>pull request (拉取请求)&lt;/td>
+&lt;td>用于比较和讨论分支差异的功能，支持代码评审、评论与集成测试&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>HEAD&lt;/td>
+&lt;td>代表当前工作目录的指针，可通过 &lt;code>git checkout&lt;/code> 移动到不同分支、标签或提交&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>配置工具&lt;/td>
+&lt;td>&lt;code>git config --global user.name &amp;quot;[name]&amp;quot;&lt;/code>&lt;/td>
+&lt;td>配置全局 commit 关联的用户名&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git config --global user.email &amp;quot;[email address]&amp;quot;&lt;/code>&lt;/td>
+&lt;td>配置全局 commit 关联的邮箱地址&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git config --global color.ui auto&lt;/code>&lt;/td>
+&lt;td>启用命令行彩色输出&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>创建仓库&lt;/td>
+&lt;td>&lt;code>git init&lt;/code>&lt;/td>
+&lt;td>将现有本地目录初始化为 Git 仓库&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git remote add origin [url]&lt;/code>&lt;/td>
+&lt;td>将本地仓库与 GitHub 远端空仓库关联&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git clone [url]&lt;/code>&lt;/td>
+&lt;td>下载（克隆）GitHub 上的现有仓库及完整历史&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>分支管理&lt;/td>
+&lt;td>&lt;code>git branch [branch-name]&lt;/code>&lt;/td>
+&lt;td>创建新分支&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git switch -c [branch-name]&lt;/code>&lt;/td>
+&lt;td>创建并切换到指定分支，更新工作目录&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git merge [branch]&lt;/code>&lt;/td>
+&lt;td>将指定分支的历史合并到当前分支&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git branch -d [branch-name]&lt;/code>&lt;/td>
+&lt;td>删除指定分支&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>进行更改&lt;/td>
+&lt;td>&lt;code>git log&lt;/code>&lt;/td>
+&lt;td>列出当前分支的版本历史&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git log --follow [file]&lt;/code>&lt;/td>
+&lt;td>列出指定文件的版本历史（包含重命名记录）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git diff [first-branch]...[second-branch]&lt;/code>&lt;/td>
+&lt;td>展示两个分支之间的内容差异&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git show [commit]&lt;/code>&lt;/td>
+&lt;td>输出指定 commit 的元数据和内容变化&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git add [file]&lt;/code>&lt;/td>
+&lt;td>将文件添加快照以准备进行版本控制&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git commit -m &amp;quot;[descriptive message]&amp;quot;&lt;/code>&lt;/td>
+&lt;td>将文件快照永久记录到版本历史中&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>同步更改&lt;/td>
+&lt;td>&lt;code>git fetch&lt;/code>&lt;/td>
+&lt;td>下载远端跟踪分支的所有历史（不自动合并）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git merge&lt;/code>&lt;/td>
+&lt;td>将远端跟踪分支合并到当前本地分支&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git push&lt;/code>&lt;/td>
+&lt;td>将本地分支的所有提交上传至 GitHub&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git pull&lt;/code>&lt;/td>
+&lt;td>获取远端新提交并合并到本地分支（&lt;code>fetch&lt;/code> + &lt;code>merge&lt;/code>）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>重做提交&lt;/td>
+&lt;td>&lt;code>git reset [commit]&lt;/code>&lt;/td>
+&lt;td>撤销指定 commit 之后的提交，但保留本地文件更改&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;/td>
+&lt;td>&lt;code>git reset --hard [commit]&lt;/code>&lt;/td>
+&lt;td>放弃所有历史并彻底回退到指定提交（慎用）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>忽略文件&lt;/td>
+&lt;td>&lt;code>.gitignore&lt;/code>（模板见 &lt;a class="link" href="https://github.com/github/gitignore" target="_blank" rel="noopener"
+>github.com/github/gitignore&lt;/a>）&lt;/td>
+&lt;td>指定不需要被 Git 跟踪的文件&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;ul>
+&lt;li>submodule&lt;/li>
+&lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git submodule add [git@github.com:xxx/submodule.git] [directory] # 添加子模块
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git clone [git@github.com:xxx/submodule.git] [directory] --recurse-submodules # 克隆一个存储库,并自动更新仓库中所有子模块（更新可能不兼容，慎用）
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git submodule update # 更新
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;strong>问题&lt;/strong>&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>问题&lt;/li>
+&lt;/ul>
 &lt;ol>
 &lt;li>更新被拒绝，因为远程仓库包含您本地尚不存在的提交。&lt;/li>
 &lt;/ol>
@@ -7672,7 +7838,80 @@ data-flex-basis="236px"
 &lt;li>gitmodules错误&lt;/li>
 &lt;/ol>
 &lt;p>删掉.git和.gitmodules重新初始化更容易。&lt;/p>
-&lt;h2 id="push脚本">push脚本&lt;/h2>
+&lt;h2 id="使用">使用&lt;/h2>
+&lt;h2 id="git-1">git&lt;/h2>
+&lt;ul>
+&lt;li>链接仓库&lt;/li>
+&lt;/ul>
+&lt;ol>
+&lt;li>git配置&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git config --global user.name &amp;#34;John Doe&amp;#34; # 配置github账号用户名
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git config --global user.email johndoe@example.com # 配置邮箱
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="2">
+&lt;li>连接github&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（新版）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（旧版 ）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制密钥（ubuntu）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">type %USERPROFILE%\.ssh\id_ed25519.pub | clip # 复制密钥（windows powershell）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="3">
+&lt;li>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加密钥&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh -T git@github.com # 验证连接
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
+&lt;li>连接仓库&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 在本地仓库文件夹下
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git init
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 连接仓库
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git remote add origin &lt;span class="err">&amp;lt;&lt;/span>你的GitHub仓库SSH URL&amp;gt;
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="5">
+&lt;li>sourcetree连接仓库&lt;/li>
+&lt;/ol>
+&lt;p>sourcetree点添加 -&amp;gt; 设置 -&amp;gt; 远程仓库添加github仓库链接&lt;/p>
+&lt;ul>
+&lt;li>已有本地仓库push&lt;/li>
+&lt;/ul>
+&lt;p>sourcetree下拉框选所有文件 -&amp;gt; 暂存 -&amp;gt; 提交 -&amp;gt; 推送&lt;/p>
+&lt;ul>
+&lt;li>拉取远端仓库（无代码）&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git clone &lt;span class="err">&amp;lt;&lt;/span>你的GitHub仓库URL&amp;gt;
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>拉取远端仓库（协作）&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 将本地修改加入暂存区并提交
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git add .
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git commit -m &amp;#34;完成某功能&amp;#34;
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 查看有哪些分支（可选）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git ls-remote --heads origin
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 拉取远程代码
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --rebase 本地代码 -&amp;gt; 用远程更新 -&amp;gt; 用暂存区更新
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X ours 本地 -&amp;gt; 远程与暂存区合并（冲突部分用本地覆盖）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X theirs 本地 -&amp;gt; 远程与暂存区合并（冲突部分用远端覆盖）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull --rebase origin main
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 无冲突再推送
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push origin main
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>拉取远端仓库（临时切另一个分支）&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 把本地代码临时储藏（工作区和暂存区都会恢复干净）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git stash
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 查看有哪些分支（可选）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git ls-remote --heads origin
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 拉取远程代码（例如紧急切分支修Bug）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull origin main
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 把刚才藏起来的代码恢复
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git stash pop
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="push脚本">push脚本&lt;/h2>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">#!/bin/bash
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">echo -e &amp;#34;\033[0;32mDeploying updates to GitHub...\033[0m&amp;#34;
