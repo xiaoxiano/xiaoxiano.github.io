@@ -6222,7 +6222,88 @@ data-flex-basis="140px"
 &lt;/ul>
 &lt;h1 id="测试线路">测试线路&lt;/h1>
 &lt;h2 id="检测ip质量">检测IP质量&lt;/h2>
-&lt;p>在vps上运行&lt;code>bash &amp;lt;(curl -sL IP.Check.Place)&lt;/code>&lt;/p>
+&lt;p>综合体检：在vps上运行&lt;code>bash &amp;lt;(curl -sL IP.Check.Place)&lt;/code>&lt;/p>
+&lt;p>风险评分：&lt;a class="link" href="https://scamalytics.com/ip" target="_blank" rel="noopener"
+>Scamalytics IP Checker&lt;/a>（越低越好，0 为干净）&lt;/p>
+&lt;p>流媒体解锁检测：在vps上运行&lt;code>bash &amp;lt;(curl -L -s check.unlock.media)&lt;/code>&lt;/p>
+&lt;p>IP 属性：&lt;a class="link" href="https://ipdata.co/" target="_blank" rel="noopener"
+>ipdata&lt;/a>查看&lt;code>asn.type&lt;/code> / &lt;code>company.type&lt;/code>字段，company.type为付费字段&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>&lt;code>asn.type&lt;/code> (网络层)&lt;/th>
+&lt;th>&lt;code>company.type&lt;/code> (实体层)&lt;/th>
+&lt;th>俗称 / 实际属性&lt;/th>
+&lt;th>典型成因&lt;/th>
+&lt;th>风控表现与适用场景&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;code>isp&lt;/code>&lt;/td>
+&lt;td>&lt;code>isp&lt;/code>&lt;/td>
+&lt;td>双 ISP（真·住宅家宽）&lt;/td>
+&lt;td>底层网络与终端分配均属民用宽带运营商（如 Comcast 家庭宽带）。&lt;/td>
+&lt;td>极佳：权重最高，几乎通杀流媒体、严苛 AI 及跨境防关联。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>isp&lt;/code>&lt;/td>
+&lt;td>&lt;code>business&lt;/code>&lt;/td>
+&lt;td>原生商宽 / 企业专线&lt;/td>
+&lt;td>普通企业向传统电信运营商拉的固定商业宽带。&lt;/td>
+&lt;td>极佳：极健康的真实办公环境，高价值业务首选。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>isp&lt;/code> / &lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>&lt;code>education&lt;/code>&lt;/td>
+&lt;td>教育网 / 科研机构&lt;/td>
+&lt;td>IP 段注册在高校或研究所名下，接入运营商或骨干机房。&lt;/td>
+&lt;td>特殊：学术资源权限高，部分商业平台可能触发额外验证。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>isp&lt;/code> / &lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>&lt;code>government&lt;/code>&lt;/td>
+&lt;td>政府 / 公共部门&lt;/td>
+&lt;td>市政或国家机构持有的专属地址段。&lt;/td>
+&lt;td>特殊：信誉极高，几乎无垃圾流量标记，但访问民间商业服务较敏感。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>&lt;code>business&lt;/code>&lt;/td>
+&lt;td>企业云上专属 IP&lt;/td>
+&lt;td>企业向 AWS/阿里云等申请的自带 IP（BYOIP）或独立企业段。&lt;/td>
+&lt;td>良好：虽走机房路由，但信誉远高于共享普通 VPS。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>&lt;code>isp&lt;/code>&lt;/td>
+&lt;td>机房代播家宽&lt;/td>
+&lt;td>小众宽带商无独立 AS 号，借用大型数据中心的 ASN 出口路由。&lt;/td>
+&lt;td>一般（看平台）：只查 ASN 的平台会误杀，深度查实体库的平台会放行。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>business&lt;/code>&lt;/td>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>商宽混合机房&lt;/td>
+&lt;td>商宽起家的老牌运营商将部分 IP 段转租给了小机房或 VPS 商。&lt;/td>
+&lt;td>偏严：表面像企业，细分库已识别为机房，易被严格风控拦截。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>isp&lt;/code>&lt;/td>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>假家宽 / 广播 IP&lt;/td>
+&lt;td>IDC 机房租用运营商线路，或把机房 IP 广播到家宽 ASN 名下。&lt;/td>
+&lt;td>偏严：易骗过初级脚本，但严格风控库会直接按机房处理。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>&lt;code>hosting&lt;/code>&lt;/td>
+&lt;td>标准数据中心（纯机房）&lt;/td>
+&lt;td>常规云厂商或 VPS 商家（如 Vultr、搬瓦工、AWS 常规段）。&lt;/td>
+&lt;td>严格：最易触发验证码或拒访，需重点盯防黑名单和威胁分。&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
 &lt;h2 id="测试全国到vps的延迟">测试全国到VPS的延迟&lt;/h2>
 &lt;p>&lt;a class="link" href="https://tools.ipip.net/ping.php" target="_blank" rel="noopener"
 >ipip.net的ping工具&lt;/a>输入ip，选择中国，然后ping。&lt;/p>
