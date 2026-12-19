@@ -7835,7 +7835,7 @@ data-flex-basis="236px"
 &lt;td>删除指定分支&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>进行更改&lt;/td>
+&lt;td>版本历史&lt;/td>
 &lt;td>&lt;code>git log&lt;/code>&lt;/td>
 &lt;td>列出当前分支的版本历史&lt;/td>
 &lt;/tr>
@@ -7867,7 +7867,7 @@ data-flex-basis="236px"
 &lt;tr>
 &lt;td>同步更改&lt;/td>
 &lt;td>&lt;code>git fetch&lt;/code>&lt;/td>
-&lt;td>下载远端跟踪分支的所有历史（不自动合并）&lt;/td>
+&lt;td>下载远端跟踪分支的所有历史（仅拉取提交树信息）&lt;/td>
 &lt;/tr>
 &lt;tr>
 &lt;td>&lt;/td>
@@ -7912,6 +7912,14 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 更新
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git submodule update
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>git rebase&lt;/li>
+&lt;/ul>
+&lt;p>绝对不要对公共分支做 Interactive Rebase：因为变基会生成全新的 Commit ID（哈希值），如果别人已经拉取了旧的历史，会导致团队协作出现严重的记录冲突。&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， main 有的新提交，以新的 main 基底
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase main feature
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 合并提交：把多个&amp;#34;fix bug&amp;#34;提交合并成一个功能提交
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase -i HEAD~3
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
 &lt;li>问题&lt;/li>
 &lt;/ul>
 &lt;ol>
@@ -7923,9 +7931,8 @@ data-flex-basis="236px"
 &lt;/ol>
 &lt;p>删掉.git和.gitmodules重新初始化更容易。&lt;/p>
 &lt;h2 id="使用">使用&lt;/h2>
-&lt;h2 id="git-1">git&lt;/h2>
 &lt;ul>
-&lt;li>链接仓库&lt;/li>
+&lt;li>连接仓库&lt;/li>
 &lt;/ul>
 &lt;ol>
 &lt;li>git配置&lt;/li>
@@ -7937,29 +7944,21 @@ data-flex-basis="236px"
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh-keygen -t ed25519 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（新版）
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">ssh-keygen -t rsa -b 4096 -C &amp;#34;your_email@example.com&amp;#34; # 生成SSH Keys（旧版 ）
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制密钥（ubuntu）
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">type %USERPROFILE%\.ssh\id_ed25519.pub | clip # 复制密钥（windows powershell）
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">cat ~/.ssh/id_ed25519.pub # 复制密钥（ubuntu）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">clip &lt;span class="err">&amp;lt;&lt;/span> &amp;#34;%USERPROFILE%\.ssh\id_ed25519.pub&amp;#34; # 复制密钥（windows cmd）
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="3">
 &lt;li>点击github右上角头像-&amp;gt; Settings -&amp;gt; SSH and GPG Keys -&amp;gt; New SSH key添加密钥&lt;/li>
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ssh -T git@github.com # 验证连接
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
-&lt;li>连接仓库&lt;/li>
-&lt;/ol>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>已有本地仓库push到远端&lt;/li>
+&lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 在本地仓库文件夹下
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git init
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 连接仓库
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git remote add origin &lt;span class="err">&amp;lt;&lt;/span>你的GitHub仓库SSH URL&amp;gt;
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="5">
-&lt;li>sourcetree连接仓库&lt;/li>
-&lt;/ol>
-&lt;p>sourcetree点添加 -&amp;gt; 设置 -&amp;gt; 远程仓库添加github仓库链接&lt;/p>
-&lt;ul>
-&lt;li>已有本地仓库push&lt;/li>
-&lt;/ul>
-&lt;p>windows使用sourcetree：下拉框选所有文件 -&amp;gt; 暂存 -&amp;gt; 提交 -&amp;gt; 推送&lt;/p>
-&lt;p>ubuntu使用push脚本：&lt;/p>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 在 github 网页端新建仓库，再连接
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git remote add origin &lt;span class="err">&amp;lt;&lt;/span>仓库SSH URL&amp;gt;
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>后续 ubuntu使用push脚本：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">#!/bin/bash
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">echo -e &amp;#34;\033[0;32mDeploying updates to GitHub...\033[0m&amp;#34;
@@ -7977,11 +7976,11 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># Push source and build repos.
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push origin master
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
-&lt;li>拉取远端仓库（无代码）&lt;/li>
+&lt;li>首次拉取远端仓库（本地无代码）&lt;/li>
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git clone &lt;span class="err">&amp;lt;&lt;/span>你的GitHub仓库URL&amp;gt;
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
-&lt;li>拉取远端仓库（协作）&lt;/li>
+&lt;li>拉取远端仓库（后续协作）&lt;/li>
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 将本地修改加入暂存区并提交
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git add .
@@ -7991,15 +7990,15 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git ls-remote --heads origin
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 拉取远程代码
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --rebase 本地代码 -&amp;gt; 用远程更新 -&amp;gt; 用暂存区更新
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X ours 本地 -&amp;gt; 远程与暂存区合并（冲突部分用本地覆盖）
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X theirs 本地 -&amp;gt; 远程与暂存区合并（冲突部分用远端覆盖）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --rebase 先远程更新原始代码 -&amp;gt; 再用暂存区更新代码
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X ours 先远程与暂存区合并（冲突部分用本地覆盖）-&amp;gt; 再更新原始代码
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X theirs 先远程与暂存区合并（冲突部分用远端覆盖）-&amp;gt; 再更新原始代码
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull --rebase origin main
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 无冲突再推送
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push origin main
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
-&lt;li>拉取远端仓库（临时切另一个分支）&lt;/li>
+&lt;li>拉取远端仓库（临时切换分支）&lt;/li>
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 把本地代码临时储藏（工作区和暂存区都会恢复干净）
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git stash
@@ -8012,7 +8011,80 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 把刚才藏起来的代码恢复
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git stash pop
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="公开仓库fork为私有仓库">公开仓库fork为私有仓库&lt;/h2>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="gui">GUI&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>工具名称&lt;/th>
+&lt;th>支持平台&lt;/th>
+&lt;th>特点&lt;/th>
+&lt;th>缺点&lt;/th>
+&lt;th>费用&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Fork&lt;/td>
+&lt;td>Windows、macOS&lt;/td>
+&lt;td>多仓库管理、冲突解决、实时差异对比、分支可视化，支持任务列表与注释&lt;/td>
+&lt;td>pull 二次确认&lt;/td>
+&lt;td>免费（偶尔购买弹窗）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>SourceTree（本文使用）&lt;/td>
+&lt;td>Windows、macOS&lt;/td>
+&lt;td>支持默认项目存储路径设置、日志与差异对比&lt;/td>
+&lt;td>有bug&lt;/td>
+&lt;td>免费&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>ugit（腾讯）&lt;/td>
+&lt;td>Windows、macOS&lt;/td>
+&lt;td>无冲突直接提交，无需先 Pull 再 Push，支持大文件无损下载。&lt;/td>
+&lt;td>缺少高级操作&lt;/td>
+&lt;td>免费&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>TortoiseGit（小乌龟）&lt;/td>
+&lt;td>Windows&lt;/td>
+&lt;td>集成在资源管理器右键菜单中操作，单文件右键快速追溯历史&lt;/td>
+&lt;td>Pull / Push确认弹窗&lt;/td>
+&lt;td>免费开源&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;ol>
+&lt;li>
+&lt;p>github头像 -&amp;gt; Settings -&amp;gt; Developer settings -&amp;gt; Personal access tokens -&amp;gt; 选择无限日期和全部权限 -&amp;gt; 复制密钥&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>远端 -&amp;gt; 编辑账户 -&amp;gt; 添加 -&amp;gt; 如下配置 -&amp;gt; 刷新 Personal Access Token -&amp;gt; Tokens (classic) -&amp;gt; 粘贴密钥&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;ul>
+&lt;li>
+&lt;p>托管服务商:GitHub&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>首选协议:SSH&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>验证： Personal Access Token&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>clone远端仓库&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;p>远端 -&amp;gt; 选择仓库 -&amp;gt; 选本地路径克隆&lt;/p>
+&lt;ul>
+&lt;li>添加本地已有仓库&lt;/li>
+&lt;/ul>
+&lt;p>sourcetree点添加 -&amp;gt; 设置 -&amp;gt; 远程仓库添加github仓库链接&lt;/p>
+&lt;ul>
+&lt;li>push&lt;/li>
+&lt;/ul>
+&lt;p>下拉框选所有文件 -&amp;gt; 暂存 -&amp;gt; 提交 -&amp;gt; 推送&lt;/p>
+&lt;h2 id="公开仓库fork为私有仓库">公开仓库fork为私有仓库&lt;/h2>
 &lt;ol>
 &lt;li>fork一个公开仓库&lt;/li>
 &lt;li>使用github&lt;a class="link" href="https://github.com/new/import" target="_blank" rel="noopener"
