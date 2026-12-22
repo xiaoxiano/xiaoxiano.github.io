@@ -1700,7 +1700,7 @@ data-flex-basis="140px"
 &lt;tr>
 &lt;td>Zgovps（2021年新商家）&lt;/td>
 &lt;td>美国AS9929特价款&lt;/td>
-&lt;td>$42/年（特价活动）&lt;/td>
+&lt;td>$42/年（特价活动，偶而断流）&lt;/td>
 &lt;/tr>
 &lt;tr>
 &lt;td>vmiss（2022年新商家）&lt;/td>
@@ -1718,29 +1718,59 @@ data-flex-basis="140px"
 &lt;thead>
 &lt;tr>
 &lt;th>静态住宅ip商家&lt;/th>
+&lt;th>特点&lt;/th>
 &lt;th>产品&lt;/th>
-&lt;th>价格&lt;/th>
 &lt;/tr>
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
 &lt;td>vircs&lt;/td>
-&lt;td>美国自有公寓部署&lt;/td>
+&lt;td>美国自有公寓部署，目前ip质量最稳定的商家&lt;/td>
 &lt;td>$345/年 - 8G 4核 无限流量 50Mbps（AT&amp;amp;T）&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>lisahost&lt;/td>
-&lt;td>美国非优化-静态住宅ip特价款&lt;/td>
-&lt;td>899元/年 - 1G 1核 1T/月 100Mbps（Atlas）&lt;/td>
+&lt;td>boil cloud&lt;/td>
+&lt;td>大带宽，价格稍高&lt;/td>
+&lt;td>$1155/年 - 1G 1核 5T/月 500Mbps&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>aaitr（需预订） 、qq.pw（需预订）&lt;/td>
-&lt;td>-&lt;/td>
-&lt;td>-&lt;/td>
+&lt;td>qq.pw（需预订）&lt;/td>
+&lt;td>夏威夷家宽，大带宽，延迟稍高&lt;/td>
+&lt;td>$420+/年 - 3G 2核 1T/月 400Mbps&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>按ip使用&lt;/td>
+&lt;td>aaitr（需预订）&lt;/td>
+&lt;td>目前最具性价比的真实家宽商家，静态IP产品无需实名，IP 循环销售，上新IP段时可入&lt;/td>
+&lt;td>¥1430/年 - 2G 2核 2T/月 100Mbps&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>以下为需谨慎购买的商家&lt;/td>
 &lt;td>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>lisahost&lt;/td>
+&lt;td>伪家宽风险，网上口碑不佳&lt;/td>
+&lt;td>静态住宅ip特价款 ¥899元/年 - 1G 1核 1T/月 100Mbps（Atlas）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>zorocloud&lt;/td>
+&lt;td>伪家宽风险，网上口碑不佳&lt;/td>
+&lt;td>-&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>干杯云&lt;/td>
+&lt;td>禁止中国大陆 IP直连，小体量家宽上游宽带变动，不退款&lt;/td>
+&lt;td>-&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>ATTVPS、CBLINK&lt;/td>
+&lt;td>2026年新商家，IP可能不稳定&lt;/td>
+&lt;td>-&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>以下为按ip使用的商家&lt;/td>
+&lt;td>ip质量不可控，ip变动需选同地区， 不建议长期使用&lt;/td>
 &lt;td>&lt;/td>
 &lt;/tr>
 &lt;tr>
@@ -2410,6 +2440,607 @@ loading="lazy"
 >ECS价格计算器&lt;/a>&lt;/p>
 &lt;p>&lt;a class="link" href="https://help.aliyun.com/zh/govcloud/getting-started/select-storage-services" target="_blank" rel="noopener"
 >如何选购存储&lt;/a>&lt;/p>
+&lt;h1 id="red-hat-文档">Red Hat 文档&lt;/h1>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>文档&lt;/th>
+&lt;th>用途&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_3scale_api_management/2.16" target="_blank" rel="noopener"
+>Red Hat 3scale API Management&lt;/a>&lt;/td>
+&lt;td>API 全生命周期管理平台，用于构建、部署、保护和监控 API。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_management_for_kubernetes/5.0" target="_blank" rel="noopener"
+>Red Hat Advanced Cluster Management for Kubernetes&lt;/a>&lt;/td>
+&lt;td>跨混合云和多云环境统一管理、监控和治理多个 Kubernetes 集群。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_security_for_kubernetes/5.0" target="_blank" rel="noopener"
+>Red Hat Advanced Cluster Security for Kubernetes&lt;/a>&lt;/td>
+&lt;td>Kubernetes 原生安全平台，覆盖构建、部署和运行时的容器安全防护。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_advanced_developer_suite_-_software_supply_chain/1.9" target="_blank" rel="noopener"
+>Red Hat Advanced Developer Suite&lt;/a>&lt;/td>
+&lt;td>集成的软件开发与安全供应链工具套件，加速应用开发并确保安全。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ai/3" target="_blank" rel="noopener"
+>Red Hat AI&lt;/a>&lt;/td>
+&lt;td>Red Hat 人工智能产品与解决方案的综合文档入口。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ai_enterprise/3.6" target="_blank" rel="noopener"
+>Red Hat AI Enterprise&lt;/a>&lt;/td>
+&lt;td>面向企业级生产环境的 AI 模型训练、部署与运维平台文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ai_factory_with_nvidia/3.6" target="_blank" rel="noopener"
+>Red Hat AI Factory with NVIDIA&lt;/a>&lt;/td>
+&lt;td>结合 NVIDIA 硬件与软件栈的企业级 AI 基础设施参考架构与指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ai_gateway/3.6" target="_blank" rel="noopener"
+>Red Hat AI Gateway&lt;/a>&lt;/td>
+&lt;td>统一管理、路由和保护 AI 模型 API 调用的网关服务文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ai_inference/3.6" target="_blank" rel="noopener"
+>Red Hat AI Inference&lt;/a>&lt;/td>
+&lt;td>优化和加速大模型及 AI 工作负载在生产环境中的推理服务指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_amq/2021.q4" target="_blank" rel="noopener"
+>Red Hat AMQ&lt;/a>&lt;/td>
+&lt;td>基于开源技术的高性能企业级异步消息传递平台文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_amq_broker/7.14" target="_blank" rel="noopener"
+>Red Hat AMQ Broker&lt;/a>&lt;/td>
+&lt;td>基于 Apache ActiveMQ Artemis 的消息代理（Broker）配置与运维指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_amq/2021.q4" target="_blank" rel="noopener"
+>AMQ interconnect&lt;/a>&lt;/td>
+&lt;td>轻量级 AMQP 消息路由器，用于构建跨网络的消息通信拓扑。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7" target="_blank" rel="noopener"
+>Red Hat Ansible Automation Platform&lt;/a>&lt;/td>
+&lt;td>企业级 IT 自动化平台，涵盖配置管理、应用部署和工作流编排。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/ansible_on_clouds/2.x" target="_blank" rel="noopener"
+>Red Hat Ansible Automation Platform on Clouds&lt;/a>&lt;/td>
+&lt;td>在各大公有云平台上部署与运行 Ansible 自动化平台的指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform_on_microsoft_azure/2.x" target="_blank" rel="noopener"
+>Red Hat Ansible Automation Platform on Microsoft Azure&lt;/a>&lt;/td>
+&lt;td>在 Microsoft Azure 上作为托管应用部署和使用 Ansible 的文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform_service_on_aws/2.x" target="_blank" rel="noopener"
+>Red Hat Ansible Automation Platform Service on AWS&lt;/a>&lt;/td>
+&lt;td>在 AWS 上部署和使用 Ansible 自动化平台的托管服务指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/automation_orchestrator/2026.8" target="_blank" rel="noopener"
+>Red Hat Ansible Automation Platform — automation orchestrator&lt;/a>&lt;/td>
+&lt;td>Ansible 自动化编排器，用于管理和协调复杂的多步骤自动化任务。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ansible_inside/1.3" target="_blank" rel="noopener"
+>Red Hat Ansible Inside&lt;/a>&lt;/td>
+&lt;td>将 Ansible 自动化能力嵌入到第三方产品或平台中的集成文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ansible_lightspeed_with_ibm_watsonx_code_assistant/2.x_latest" target="_blank" rel="noopener"
+>Red Hat Ansible Lightspeed&lt;/a>&lt;/td>
+&lt;td>结合生成式 AI 的 Ansible 辅助工具，用于自动生成和优化 Playbook。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_apache_camel/4.22" target="_blank" rel="noopener"
+>Red Hat build of Apache Camel&lt;/a>&lt;/td>
+&lt;td>企业级集成框架，使用标准 EIP 模式连接不同系统与数据源。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_apicurio_registry/3.3" target="_blank" rel="noopener"
+>Red Hat build of Apicurio Registry&lt;/a>&lt;/td>
+&lt;td>开源 API 和 Schema（如 Avro、Protobuf、OpenAPI）注册中心文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_application_foundations/2024" target="_blank" rel="noopener"
+>Red Hat Application Foundations&lt;/a>&lt;/td>
+&lt;td>用于构建和运行云原生应用的综合运行时、消息与集成组件集合。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/assisted_installer_for_openshift_container_platform/2026" target="_blank" rel="noopener"
+>Assisted Installer&lt;/a>&lt;/td>
+&lt;td>提供向导式 Web 界面，简化 OpenShift 集群的裸机或混合云安装部署。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/builds_for_red_hat_openshift/1.9" target="_blank" rel="noopener"
+>builds for Red Hat OpenShift&lt;/a>&lt;/td>
+&lt;td>OpenShift 中的容器镜像构建框架（如 Shipwright/BuildConfig）使用指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ceph_storage/9" target="_blank" rel="noopener"
+>Red Hat Ceph Storage&lt;/a>&lt;/td>
+&lt;td>可扩展的开源软件定义存储平台，支持对象、块和文件存储。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_certificate_system/11" target="_blank" rel="noopener"
+>Red Hat Certificate System&lt;/a>&lt;/td>
+&lt;td>企业级公钥基础设施（PKI）解决方案，用于签发和管理数字证书。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_cluster_observability_operator/1-latest" target="_blank" rel="noopener"
+>cluster observability&lt;/a>&lt;/td>
+&lt;td>集群级可观测性工具文档，用于收集指标、日志和监控集群健康状态。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_connectivity_link/1.5" target="_blank" rel="noopener"
+>Red Hat Connectivity Link&lt;/a>&lt;/td>
+&lt;td>针对 Kubernetes/OpenShift 的多集群应用连接、网关与流量管理方案。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/cost_management_service/1-latest" target="_blank" rel="noopener"
+>cost management&lt;/a>&lt;/td>
+&lt;td>跟踪、分析并优化 OpenShift 及混合云基础设施成本的工具文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_cryostat/4" target="_blank" rel="noopener"
+>Red Hat build of Cryostat&lt;/a>&lt;/td>
+&lt;td>针对容器化 Java 应用的 JFR（Java Flight Recorder）持续性能分析工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_customer_portal/1" target="_blank" rel="noopener"
+>Red Hat Customer Portal&lt;/a>&lt;/td>
+&lt;td>Red Hat 客户门户的使用指南，涵盖订阅管理、技术支持和知识库查询。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_data_grid/8.6" target="_blank" rel="noopener"
+>Red Hat Data Grid&lt;/a>&lt;/td>
+&lt;td>基于 Infinispan 的分布式内存数据网格与高性能缓存平台。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_debezium/3.6.3" target="_blank" rel="noopener"
+>Red Hat build of Debezium&lt;/a>&lt;/td>
+&lt;td>分布式变更数据捕获（CDC）平台，用于实时流式传输数据库变更。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_decision_manager/7.13" target="_blank" rel="noopener"
+>Red Hat Decision Manager&lt;/a>&lt;/td>
+&lt;td>业务规则引擎和决策管理平台（Drools），用于自动化复杂业务决策。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_developer_hub/2.1" target="_blank" rel="noopener"
+>Red Hat Developer Hub&lt;/a>&lt;/td>
+&lt;td>基于 Backstage 的内部开发者门户，集中管理软件目录、文档和模板。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_developer_tools/1" target="_blank" rel="noopener"
+>Red Hat Developer Tools&lt;/a>&lt;/td>
+&lt;td>适用于 RHEL 的现代编程语言、编译器（GCC、LLVM、Go、Rust 等）与调试工具指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_developer_toolset/12" target="_blank" rel="noopener"
+>Red Hat Developer Toolset (As shipped in RHEL Software Collections)&lt;/a>&lt;/td>
+&lt;td>通过 SCL 分发的 C/C++/Fortran 编译工具链，用于兼容旧版 RHEL 环境。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_device_edge/4" target="_blank" rel="noopener"
+>Red Hat Device Edge&lt;/a>&lt;/td>
+&lt;td>面向资源受限边缘计算设备的轻量级操作系统与容器编排方案。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_directory_server/13" target="_blank" rel="noopener"
+>Red Hat Directory Server&lt;/a>&lt;/td>
+&lt;td>企业级 LDAP 目录服务器，用于集中存储和验证用户与系统身份信息。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_distributed_tracing_platform/3.11" target="_blank" rel="noopener"
+>distributed tracing&lt;/a>&lt;/td>
+&lt;td>基于 OpenTelemetry/Jaeger 的分布式链路追踪工具配置与使用指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_eclipse_vert.x/4.3" target="_blank" rel="noopener"
+>Red Hat build of Eclipse Vert.x&lt;/a>&lt;/td>
+&lt;td>用于在 JVM 上构建高性能、事件驱动的响应式应用的工具包文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_ecosystem_certification/2026" target="_blank" rel="noopener"
+>Red Hat Ecosystem Certification&lt;/a>&lt;/td>
+&lt;td>合作伙伴硬件、软件和容器在 Red Hat 平台上的兼容性认证指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_edge_manager/1.4" target="_blank" rel="noopener"
+>Red Hat Edge Manager&lt;/a>&lt;/td>
+&lt;td>用于大规模远程管理、更新和监控边缘设备车队的管理平台。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10" target="_blank" rel="noopener"
+>Red Hat Enterprise Linux&lt;/a>&lt;/td>
+&lt;td>企业级 Linux 操作系统（RHEL）的安装、系统管理、网络与安全核心文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_nvidia/26.03" target="_blank" rel="noopener"
+>Red Hat Enterprise Linux for NVIDIA&lt;/a>&lt;/td>
+&lt;td>针对 NVIDIA GPU 及 AI/HPC 工作负载优化的 RHEL 部署与配置指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/10" target="_blank" rel="noopener"
+>Red Hat Enterprise Linux for Real Time&lt;/a>&lt;/td>
+&lt;td>专为低延迟、高确定性响应场景（如电信、金融交易）优化的 RHEL 版本。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_sap_solutions/10" target="_blank" rel="noopener"
+>Red Hat Enterprise Linux for SAP Solutions&lt;/a>&lt;/td>
+&lt;td>专为运行 SAP HANA 及 SAP NetWeaver 应用优化的 RHEL 配置文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_ai/3.5" target="_blank" rel="noopener"
+>Red Hat Enterprise Linux AI&lt;/a>&lt;/td>
+&lt;td>集成开源 LLM（如 Granite）和 InstructLab 的基础模型开发与测试平台。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_fuse/7.13" target="_blank" rel="noopener"
+>Red Hat Fuse&lt;/a>&lt;/td>
+&lt;td>分布式企业服务总线（ESB）与集成平台，用于连接云端和本地应用。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_gluster_storage/3.5" target="_blank" rel="noopener"
+>Red Hat Gluster Storage&lt;/a>&lt;/td>
+&lt;td>软件定义分布式文件系统，适用于非结构化数据存储与共享。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_hardened_images/1-latest" target="_blank" rel="noopener"
+>Red Hat Hardened Images&lt;/a>&lt;/td>
+&lt;td>经过安全加固和最小化裁剪的容器基础镜像使用与合规指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_hybrid_cloud_console/1-latest" target="_blank" rel="noopener"
+>Red Hat Hybrid Cloud Console&lt;/a>&lt;/td>
+&lt;td>Red Hat 混合云管理控制台，统一提供 Insights 分析、订阅和集群管理。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/hybrid_committed_spend/1-latest" target="_blank" rel="noopener"
+>Hybrid committed spend&lt;/a>&lt;/td>
+&lt;td>混合云承诺消费计划的账单管理、额度使用和报表指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_hyperconverged_infrastructure_for_virtualization/1.8" target="_blank" rel="noopener"
+>Red Hat Hyperconverged Infrastructure for Virtualization&lt;/a>&lt;/td>
+&lt;td>将计算、存储（Gluster）和虚拟化集成于一体的超融合基础架构文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/identity_management_in_red_hat_enterprise_linux/10" target="_blank" rel="noopener"
+>Identity Management in Red Hat Enterprise Linux&lt;/a>&lt;/td>
+&lt;td>RHEL 内置的身份管理（IdM/FreeIPA）方案，提供集中认证与策略控制。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_integration/2023.q4" target="_blank" rel="noopener"
+>Red Hat Integration&lt;/a>&lt;/td>
+&lt;td>包含 API 管理、消息队列、数据变更捕获等在内的全面应用集成套件。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_jboss_core_services/2.4.62" target="_blank" rel="noopener"
+>Red Hat JBoss Core Services Collection&lt;/a>&lt;/td>
+&lt;td>跨 JBoss 中间件共享的基础组件集合（如 Apache HTTP Server、OpenSSL 等）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_jboss_data_virtualization/6.4" target="_blank" rel="noopener"
+>Red Hat JBoss Data Virtualization&lt;/a>&lt;/td>
+&lt;td>数据虚拟化平台，将分散的数据源抽象为统一的虚拟数据视图。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_jboss_enterprise_application_platform/8.1" target="_blank" rel="noopener"
+>Red Hat JBoss Enterprise Application Platform&lt;/a>&lt;/td>
+&lt;td>符合 Jakarta EE 标准的企业级 Java 应用服务器部署与调优指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_jboss_web_server/7.1" target="_blank" rel="noopener"
+>Red Hat JBoss Web Server&lt;/a>&lt;/td>
+&lt;td>集成 Apache HTTP Server 与 Apache Tomcat 的轻量级 Web 服务器套件。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_keycloak/26.6" target="_blank" rel="noopener"
+>Red Hat build of Keycloak&lt;/a>&lt;/td>
+&lt;td>开源身份与访问管理（IAM）解决方案，支持 SSO、OAuth 2.0 和 OIDC。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_learning_subscription/1-latest" target="_blank" rel="noopener"
+>Red Hat Learning Subscription&lt;/a>&lt;/td>
+&lt;td>Red Hat 官方在线培训订阅服务的使用、课程与实验环境指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_lightspeed/1-latest" target="_blank" rel="noopener"
+>Red Hat Lightspeed&lt;/a>&lt;/td>
+&lt;td>Red Hat AI 助手产品线文档，提供运维与开发智能化辅助。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/lightwell_network/current" target="_blank" rel="noopener"
+>Lightwell Network&lt;/a>&lt;/td>
+&lt;td>Lightwell 网络相关解决方案与基础设施配置文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_logging/6.7" target="_blank" rel="noopener"
+>logging for Red Hat OpenShift&lt;/a>&lt;/td>
+&lt;td>OpenShift 集群日志收集、存储、转发与可视化（Loki/Elasticsearch）指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_microshift/5.0" target="_blank" rel="noopener"
+>Red Hat build of MicroShift&lt;/a>&lt;/td>
+&lt;td>专为边缘计算和小型设备设计的超轻量级 OpenShift/Kubernetes 发行版。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/migration_toolkit_for_applications/8.3" target="_blank" rel="noopener"
+>Migration Toolkit for Applications&lt;/a>&lt;/td>
+&lt;td>帮助分析和将传统 Java 等应用迁移至现代云原生及容器环境的工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/migration_toolkit_for_containers/index" target="_blank" rel="noopener"
+>Migration Toolkit for Containers&lt;/a>&lt;/td>
+&lt;td>将有状态容器应用及持久卷在不同 OpenShift 集群间迁移的工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/migration_toolkit_for_virtualization/5.0" target="_blank" rel="noopener"
+>Migration Toolkit for Virtualization&lt;/a>&lt;/td>
+&lt;td>将虚拟机（如 VMware vSphere、RHV）大规模迁移至 OpenShift Virtualization 的工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/monitoring_stack_for_red_hat_openshift/5.0" target="_blank" rel="noopener"
+>monitoring stack&lt;/a>&lt;/td>
+&lt;td>基于 Prometheus 和 Alertmanager 的集群监控、指标告警配置文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/net/11.0" target="_blank" rel="noopener"
+>.NET&lt;/a>&lt;/td>
+&lt;td>在 RHEL 和 OpenShift 上安装、开发及部署 Microsoft .NET 应用的指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_node.js/24" target="_blank" rel="noopener"
+>Red Hat build of Node.js&lt;/a>&lt;/td>
+&lt;td>在 RHEL 和 OpenShift 上使用 Red Hat 官方支持版 Node.js 运行时的文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_offline_knowledge_portal/1" target="_blank" rel="noopener"
+>Red Hat Offline Knowledge Portal&lt;/a>&lt;/td>
+&lt;td>离线环境（Air-gapped）下的 Red Hat 文档与知识库部署使用指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_openjdk/25" target="_blank" rel="noopener"
+>Red Hat build of OpenJDK&lt;/a>&lt;/td>
+&lt;td>在 Linux、Windows 及容器环境中使用 Red Hat 构建版 OpenJDK 的文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_for_nvidia/26.03" target="_blank" rel="noopener"
+>Red Hat OpenShift for NVIDIA&lt;/a>&lt;/td>
+&lt;td>在 OpenShift 上集成 NVIDIA GPU Operator 及加速 AI 工作负载的指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6" target="_blank" rel="noopener"
+>Red Hat OpenShift AI&lt;/a>&lt;/td>
+&lt;td>用于构建、训练、部署和监控 AI/ML 模型及应用的云原生 MLOps 平台。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_api_management/1" target="_blank" rel="noopener"
+>Red Hat OpenShift API Management&lt;/a>&lt;/td>
+&lt;td>专为 OpenShift 设计的全托管 API 管理附加服务文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_cluster_manager/1-latest" target="_blank" rel="noopener"
+>Red Hat OpenShift Cluster Manager&lt;/a>&lt;/td>
+&lt;td>在云端统一创建、配置、升级和监控多个 OpenShift 集群的控制平面。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_container_platform/5.0" target="_blank" rel="noopener"
+>Red Hat OpenShift Container Platform&lt;/a>&lt;/td>
+&lt;td>企业级 Kubernetes 容器平台核心文档，涵盖安装、网络、存储与运维。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_data_foundation/5.0" target="_blank" rel="noopener"
+>Red Hat OpenShift Data Foundation&lt;/a>&lt;/td>
+&lt;td>为 OpenShift 提供软件定义存储与数据服务的云原生存储平台。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_dedicated/current" target="_blank" rel="noopener"
+>Red Hat OpenShift Dedicated&lt;/a>&lt;/td>
+&lt;td>由 Red Hat 全托管的单租户公有云 OpenShift 服务（运行于 AWS/GCP）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_dev_spaces/3.32" target="_blank" rel="noopener"
+>Red Hat OpenShift Dev Spaces&lt;/a>&lt;/td>
+&lt;td>基于 Kubernetes/Web 的云端集成开发环境（IDE），实现开箱即用开发。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_gitops/1.23" target="_blank" rel="noopener"
+>Red Hat OpenShift GitOps&lt;/a>&lt;/td>
+&lt;td>基于 Argo CD 的声明式 GitOps 持续交付与应用配置同步工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_lightspeed/2.0" target="_blank" rel="noopener"
+>Red Hat OpenShift Lightspeed&lt;/a>&lt;/td>
+&lt;td>集成在 OpenShift 控制台中的生成式 AI 助手，辅助故障排查与操作。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_observability/1" target="_blank" rel="noopener"
+>Red Hat OpenShift observability&lt;/a>&lt;/td>
+&lt;td>OpenShift 全栈可观测性方案（指标、日志、链路追踪）配置文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_pipelines/1.25" target="_blank" rel="noopener"
+>Red Hat OpenShift Pipelines&lt;/a>&lt;/td>
+&lt;td>基于 Tekton 的云原生 CI/CD 流水线构建、运行与管理指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_platform_plus/4" target="_blank" rel="noopener"
+>Red Hat OpenShift Platform Plus&lt;/a>&lt;/td>
+&lt;td>包含 OpenShift 核心、高级安全、多集群管理及仓库的增强版套装文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/openshift_sandboxed_containers/1.14" target="_blank" rel="noopener"
+>Red Hat OpenShift sandboxed containers&lt;/a>&lt;/td>
+&lt;td>基于 Kata Containers 为工作负载提供轻量级虚拟机级安全隔离的文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_serverless/1.37" target="_blank" rel="noopener"
+>Red Hat OpenShift Serverless&lt;/a>&lt;/td>
+&lt;td>基于 Knative 的无服务器平台，支持容器应用的按需自动扩缩容至零。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_service_mesh/3.5" target="_blank" rel="noopener"
+>Red Hat OpenShift Service Mesh&lt;/a>&lt;/td>
+&lt;td>基于 Istio 的微服务网格，提供流量控制、零信任安全与可观测性。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/current" target="_blank" rel="noopener"
+>Red Hat OpenShift Service on AWS&lt;/a>&lt;/td>
+&lt;td>与 AWS 联合构建和托管的原生 OpenShift 云服务（ROSA）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current" target="_blank" rel="noopener"
+>Red Hat OpenShift Service on AWS (classic architecture)&lt;/a>&lt;/td>
+&lt;td>采用经典架构部署的 AWS 托管 OpenShift 服务（ROSA Classic）文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_virtualization/5.0" target="_blank" rel="noopener"
+>Red Hat OpenShift Virtualization&lt;/a>&lt;/td>
+&lt;td>基于 KubeVirt，在 OpenShift 集群中同时运行和管理虚拟机与容器。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openshift_virtualization_engine/4" target="_blank" rel="noopener"
+>Red Hat OpenShift Virtualization Engine&lt;/a>&lt;/td>
+&lt;td>专注于在精简版 OpenShift 平台上运行虚拟化工作负载的专用引擎文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openstack_platform/17.1" target="_blank" rel="noopener"
+>Red Hat OpenStack Platform&lt;/a>&lt;/td>
+&lt;td>企业级开源私有云 IaaS 平台，用于池化计算、存储和网络资源。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_openstack_services_on_openshift/18.0" target="_blank" rel="noopener"
+>Red Hat OpenStack Services on OpenShift&lt;/a>&lt;/td>
+&lt;td>将 OpenStack 控制平面以容器化方式运行在 OpenShift 上的新一代架构文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_opentelemetry/3.11" target="_blank" rel="noopener"
+>Red Hat build of OpenTelemetry&lt;/a>&lt;/td>
+&lt;td>用于统一收集和导出遥测数据（Traces、Metrics、Logs）的开源框架。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_optaplanner/8.38" target="_blank" rel="noopener"
+>Red Hat build of OptaPlanner&lt;/a>&lt;/td>
+&lt;td>开源 AI 约束求解器，用于优化排班、车辆路径规划和资源调度问题。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_podman_desktop/1.3" target="_blank" rel="noopener"
+>Red Hat build of Podman Desktop&lt;/a>&lt;/td>
+&lt;td>桌面端图形化工具，用于在本地开发环境中管理 Podman 容器与 Kubernetes。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_process_automation_manager/7.13" target="_blank" rel="noopener"
+>Red Hat Process Automation Manager&lt;/a>&lt;/td>
+&lt;td>业务流程管理（BPM）和工作流自动化平台（jBPM）使用指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_product_life_cycle_data_api/1.0" target="_blank" rel="noopener"
+>Red Hat Product Life Cycle Data API&lt;/a>&lt;/td>
+&lt;td>以编程方式查询 Red Hat 产品生命周期、支持阶段和终止日期的 API。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_build_of_quarkus/3.40" target="_blank" rel="noopener"
+>Red Hat build of Quarkus&lt;/a>&lt;/td>
+&lt;td>专为 Kubernetes 和容器优化的云原生全栈 Java 开发框架文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_quay/5.0" target="_blank" rel="noopener"
+>Red Hat Quay&lt;/a>&lt;/td>
+&lt;td>企业级私有容器镜像仓库，提供镜像存储、安全扫描和自动构建功能。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_satellite/6.20" target="_blank" rel="noopener"
+>Red Hat Satellite&lt;/a>&lt;/td>
+&lt;td>大规模 RHEL 基础设施生命周期管理工具（补丁、配置、订阅与部署）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_security_data_api/1.0" target="_blank" rel="noopener"
+>Red Hat Security Data API&lt;/a>&lt;/td>
+&lt;td>获取 Red Hat CVE 漏洞信息、安全公告（RHSA）和 OVAL 数据的 API 文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/serverless_logic/1.39" target="_blank" rel="noopener"
+>serverless logic&lt;/a>&lt;/td>
+&lt;td>基于云原生标准构建的无服务器工作流与业务状态机编排指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_service_interconnect/2.2" target="_blank" rel="noopener"
+>Red Hat Service Interconnect&lt;/a>&lt;/td>
+&lt;td>基于 Skupper 的应用层第 7 层多云/混合云服务安全互联方案。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_single_sign-on/7.6" target="_blank" rel="noopener"
+>single sign-on&lt;/a>&lt;/td>
+&lt;td>企业级单点登录（SSO）和访问控制服务配置指南（Keycloak 前身/关联）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_software_collections/3" target="_blank" rel="noopener"
+>Red Hat Software Collections&lt;/a>&lt;/td>
+&lt;td>允许在旧版 RHEL 上并行安装新版运行时、数据库和开发工具的集合。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_streams_for_apache_kafka/3.2" target="_blank" rel="noopener"
+>streams for Apache Kafka&lt;/a>&lt;/td>
+&lt;td>基于 Strimzi 在 OpenShift 上部署和管理 Apache Kafka 数据流平台的指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/subscription_central/1-latest" target="_blank" rel="noopener"
+>Red Hat Subscription Central&lt;/a>&lt;/td>
+&lt;td>集中管理、分配和监控 Red Hat 软件订阅与授权使用情况的文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_support_for_spring_boot/2.7" target="_blank" rel="noopener"
+>Red Hat support for Spring Boot&lt;/a>&lt;/td>
+&lt;td>在 RHEL 和 OpenShift 上运行及获得官方支持的 Spring Boot 开发指南。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_trusted_artifact_signer/1.5" target="_blank" rel="noopener"
+>Red Hat Trusted Artifact Signer&lt;/a>&lt;/td>
+&lt;td>基于 Sigstore 的软件制品数字签名、验证与供应链溯源安全工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_trusted_libraries/1.0" target="_blank" rel="noopener"
+>Red Hat Trusted Libraries&lt;/a>&lt;/td>
+&lt;td>经过安全验证、构建与维护的企业级开源依赖库文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_trusted_profile_analyzer/3.1" target="_blank" rel="noopener"
+>Red Hat Trusted Profile Analyzer&lt;/a>&lt;/td>
+&lt;td>用于管理、存储和分析软件物料清单（SBOM）及漏洞影响的安全工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_update_infrastructure/5" target="_blank" rel="noopener"
+>Red Hat Update Infrastructure&lt;/a>&lt;/td>
+&lt;td>专为云服务提供商设计的 RHEL 本地更新镜像仓库管理工具。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/red_hat_virtualization/4.4" target="_blank" rel="noopener"
+>Red Hat Virtualization&lt;/a>&lt;/td>
+&lt;td>基于 KVM 的企业级传统虚拟机管理平台（RHV）运维与管理文档。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a class="link" href="https://docs.redhat.com/en/documentation/workload_availability_for_red_hat_openshift/26.2" target="_blank" rel="noopener"
+>Workload Availability for Red Hat OpenShift&lt;/a>&lt;/td>
+&lt;td>保障 OpenShift 集群节点与工作负载高可用、故障检测和自动恢复的工具。&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
 &lt;h1 id="短信接码平台">短信接码平台&lt;/h1>
 &lt;p>&lt;a class="link" href="topstip.com/nice-patchwork-platform/" >参考&lt;/a>&lt;/p>
 &lt;table>
@@ -7903,23 +8534,6 @@ data-flex-basis="236px"
 &lt;/tbody>
 &lt;/table>
 &lt;ul>
-&lt;li>submodule&lt;/li>
-&lt;/ul>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 添加子模块
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git submodule add [git@github.com:xxx/submodule.git] [directory]
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 克隆一个存储库,并自动更新仓库中所有子模块（更新可能不兼容，慎用）
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git clone [git@github.com:xxx/submodule.git] [directory] --recurse-submodules
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 更新
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git submodule update
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
-&lt;li>git rebase&lt;/li>
-&lt;/ul>
-&lt;p>绝对不要对公共分支做 Interactive Rebase：因为变基会生成全新的 Commit ID（哈希值），如果别人已经拉取了旧的历史，会导致团队协作出现严重的记录冲突。&lt;/p>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， main 有的新提交，以新的 main 基底
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase main feature
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 合并提交：把多个&amp;#34;fix bug&amp;#34;提交合并成一个功能提交
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase -i HEAD~3
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
 &lt;li>问题&lt;/li>
 &lt;/ul>
 &lt;ol>
@@ -8084,7 +8698,79 @@ data-flex-basis="236px"
 &lt;li>push&lt;/li>
 &lt;/ul>
 &lt;p>下拉框选所有文件 -&amp;gt; 暂存 -&amp;gt; 提交 -&amp;gt; 推送&lt;/p>
-&lt;h2 id="公开仓库fork为私有仓库">公开仓库fork为私有仓库&lt;/h2>
+&lt;h2 id="实战">实战&lt;/h2>
+&lt;h3 id="子仓库">子仓库&lt;/h3>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>对比&lt;/th>
+&lt;th>Git Submodule&lt;/th>
+&lt;th>Git Subtree&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>底层原理&lt;/td>
+&lt;td>主仓库只存一个指向子仓库特定 Commit 的指针（引用）&lt;/td>
+&lt;td>把子仓库的代码和历史直接合并进主仓库的普通子目录&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>主仓库体积&lt;/td>
+&lt;td>小（不含子仓库的历史）&lt;/td>
+&lt;td>大（完整子仓库的文件和历史）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>提交历史&lt;/td>
+&lt;td>隔离，主仓库 &lt;code>git log&lt;/code> 极其纯净&lt;/td>
+&lt;td>混杂，即使加 &lt;code>--squash&lt;/code> 也会在主仓库产生合并记录&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>克隆与拉取&lt;/td>
+&lt;td>较繁琐，需加 &lt;code>--recurse-submodules&lt;/code> 或额外执行 &lt;code>submodule update&lt;/code>&lt;/td>
+&lt;td>极简，&lt;code>git clone&lt;/code> 即可拿到完整代码&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>反向推送上游&lt;/td>
+&lt;td>体验好，进入子目录像普通仓库一样直接 &lt;code>commit&lt;/code> &amp;amp; &lt;code>push&lt;/code>&lt;/td>
+&lt;td>较繁琐且慢，需通过 &lt;code>subtree split / push&lt;/code> 剥离历史再推送&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>典型适用场景&lt;/td>
+&lt;td>第三方开源库、需版本控制的依赖&lt;/td>
+&lt;td>内部公共组件、拉取后不打算回推上游&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;ul>
+&lt;li>submodule&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 添加子模块
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git submodule add [git@github.com:xxx/submodule.git] [directory]
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 克隆一个存储库,并自动更新仓库中所有子模块（更新可能不兼容，慎用）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git clone [git@github.com:xxx/submodule.git] [directory] --recurse-submodules
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 更新所有子模块
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git submodule update --init --recursive
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 主仓库 pull/push 时，同时更新子模块
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull --recurse-submodules
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>subtree&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 将子仓库拉取到主仓库目录中
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree add --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">URL&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> &lt;span class="err">&amp;lt;&lt;/span>分支名&amp;gt; --squash
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># pull/push更新子仓库
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree pull --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">URL&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> &lt;span class="err">&amp;lt;&lt;/span>分支名&amp;gt; --squash
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 把子目录的修改历史单独提取为新分支（用于向原项目提 PR，而不是 push到 main）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree split --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; -b &lt;span class="err">&amp;lt;&lt;/span>新分支名&amp;gt;
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="历史整理">历史整理&lt;/h3>
+&lt;ul>
+&lt;li>git rebase&lt;/li>
+&lt;/ul>
+&lt;p>绝对不要对公共分支做 Interactive Rebase：因为变基会生成全新的 Commit ID（哈希值），如果别人已经拉取了旧的历史，会导致团队协作出现严重的记录冲突。&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， main 有的新提交，以新的 main 基底
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase main feature
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 合并提交：把多个&amp;#34;fix bug&amp;#34;提交合并成一个功能提交
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase -i HEAD~3
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="公开仓库fork为私有仓库">公开仓库fork为私有仓库&lt;/h3>
 &lt;ol>
 &lt;li>fork一个公开仓库&lt;/li>
 &lt;li>使用github&lt;a class="link" href="https://github.com/new/import" target="_blank" rel="noopener"
