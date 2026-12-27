@@ -220,10 +220,6 @@ d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 24
 &lt;h1 id="修改主题">修改主题&lt;/h1>
 &lt;p>此处仅列举常见需修改内容，更多内容请看&lt;a class="link" href="https://docs.stack.jimmycai.com/v/zh-cn/configuration" target="_blank" rel="noopener"
 >stack主题文档&lt;/a>&lt;/p>
-&lt;p>&lt;a class="link" href="https://github.com/rmdhnreza/rmdhnreza.my.id" target="_blank" rel="noopener"
->本博客修改样式来自rmdhnreza&lt;/a>&lt;/p>
-&lt;p>&lt;a class="link" href="https://yinhe.co/archives/20210401_hugo_theme_stack.html" target="_blank" rel="noopener"
->更多定制文章可以参考这里&lt;/a>&lt;/p>
 &lt;h2 id="主题配置">主题配置&lt;/h2>
 &lt;p>1.修改~/myblog/config.yaml&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">1 baseurl: https://username.github.io # 改为自己的
@@ -412,4 +408,25 @@ Hello there, and have a nice day
 &lt;p>在~/myblog/.github/workflows/main.yml最后一行取消注释并修改&lt;code>cname: https://example.com&lt;/code>&lt;/p>
 &lt;p>执行&lt;code>bash push.sh&lt;/code>即可&lt;/p>
 &lt;p>启用https：&lt;a class="link" href="https://last2win.com/2020/02/21/github-pages-https/" target="_blank" rel="noopener"
->参考链接&lt;/a>&lt;/p></description></item></channel></rss>
+>参考链接&lt;/a>&lt;/p>
+&lt;h2 id="google收录">google收录&lt;/h2>
+&lt;ol>
+&lt;li>
+&lt;p>在 &lt;a class="link" href="https://search.google.com/search-console?hl=zh-cn" target="_blank" rel="noopener"
+>Google Search Console&lt;/a> 绑定域名并根据提示在DNS 服务商（ Cloudflare）加 TXT 记录验证。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>确认 config.yaml 的 baseURL，在项目根目录终端运行 &lt;code>hugo&lt;/code>,打开生成的 public/sitemap.xml 确认 baseURL&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>新建 static/robots.txt 中写入&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">User-agent: *
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Allow: /
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">Sitemap: https://example.com/sitemap.xml
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
+&lt;li>再去 Google Search Console 的“站点地图”里提交 &lt;a class="link" href="https://example.com/sitemap.xml" target="_blank" rel="noopener"
+>https://example.com/sitemap.xml&lt;/a>&lt;/li>
+&lt;/ol></description></item></channel></rss>

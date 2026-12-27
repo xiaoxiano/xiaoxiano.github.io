@@ -236,6 +236,7 @@ d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 24
 &lt;p>&lt;strong>DeFi（去中心化金融）：&lt;/strong> 如去中心化交易所（DEX）、借贷协议、流动性质押等。&lt;/p>
 &lt;p>&lt;strong>NFT（非同质化代币）：&lt;/strong> 支持数字艺术品、虚拟地产等独一无二的资产所有权证明。&lt;/p>
 &lt;p>&lt;strong>DAO（去中心化自治组织）：&lt;/strong> 通过智能合约实现社区共同治理和资金池管理。&lt;/p>
+&lt;p>&lt;strong>ENS（以太坊域名服务）：&lt;/strong> 通过 ENSIP-25 和 ENSIP-26，把原本只用来收款的 .eth 域名升级成了全链通用的 AI Agent 身份证与路由表。例如一家机票预订服务商持有 fly.eth，个人 AI 助理在接到“帮我订明天去东京的机票”指令后，无需打开网页，直接完成比价、出票，并通过绑定的付款偏好（如 ENSIP-31）自动支付稳定币。&lt;/p>
 &lt;h3 id="layer-2-解决方案2021">Layer 2 解决方案（2021）&lt;/h3>
 &lt;p>区块链网络在可扩展性和交易成本方面仍面临挑战，Layer 2 方案运行在以太坊等 Layer 1 链之上，通过在主链外处理大量交易，有效缓解网络拥堵，提升交易吞吐量。&lt;/p>
 &lt;h3 id="权益证明pos2022">权益证明PoS（2022）&lt;/h3>
@@ -402,14 +403,14 @@ d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 24
 &lt;td>-&lt;/td>
 &lt;td>-&lt;/td>
 &lt;/tr>
-&lt;tr>
-&lt;td>总结&lt;/td>
-&lt;td>实际体验中，Ethereum的生态、速度、 费用综合最优， Solana有强劲趋势，但其经济模型入不敷出，可持续性存疑&lt;/td>
-&lt;td>-&lt;/td>
-&lt;td>-&lt;/td>
-&lt;/tr>
 &lt;/tbody>
 &lt;/table>
+&lt;ul>
+&lt;li>总结&lt;/li>
+&lt;/ul>
+&lt;p>实际体验中，Ethereum的生态、速度、 费用综合最优。&lt;/p>
+&lt;p>Solana有强劲趋势，但其经济模型入不敷出，可持续性存疑。&lt;/p>
+&lt;p>虚拟货币具有实际刚需应用场景、先到先得、全网唯一、无法伪造或超发的特点，使其上涨成为必然，和域名这类数字资产相似。即使 Ethereum 具有不错的前景，但不能产生经营利润，不能作为价值投资，只能作为风险投资，在其发展初期就战略入局。&lt;/p>
 &lt;h1 id="入门使用">入门使用&lt;/h1>
 &lt;h2 id="功能欧易">功能（欧易）&lt;/h2>
 &lt;table>
@@ -1724,8 +1725,8 @@ data-flex-basis="140px"
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
-&lt;td>vircs&lt;/td>
-&lt;td>美国自有公寓部署，目前ip质量最稳定的商家&lt;/td>
+&lt;td>nodemach（原vircs）&lt;/td>
+&lt;td>美国自有公寓部署，目前ip质量最稳定的商家，每满31天可免费更换IP&lt;/td>
 &lt;td>$345/年 - 8G 4核 无限流量 50Mbps（AT&amp;amp;T）&lt;/td>
 &lt;/tr>
 &lt;tr>
@@ -1740,7 +1741,7 @@ data-flex-basis="140px"
 &lt;/tr>
 &lt;tr>
 &lt;td>aaitr（需预订）&lt;/td>
-&lt;td>目前最具性价比的真实家宽商家，静态IP产品无需实名，IP 循环销售，上新IP段时可入&lt;/td>
+&lt;td>目前最具性价比的真实家宽商家，静态IP产品无需实名，IP 循环销售，更换IP需付费 ¥100，上新IP段时考虑&lt;/td>
 &lt;td>¥1430/年 - 2G 2核 2T/月 100Mbps&lt;/td>
 &lt;/tr>
 &lt;tr>
@@ -3124,6 +3125,717 @@ loading="lazy"
 &lt;/tr>
 &lt;/tbody>
 &lt;/table></description></item><item><title>网络请求调试</title><link>https://xiaoxiano.github.io/p/api-test/</link><pubDate>Thu, 04 Aug 2022 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/api-test/</guid><description>&lt;h1 id="api">API&lt;/h1>
+&lt;p>API的英文即 &lt;code>A&lt;/code>pplication &lt;code>P&lt;/code>rogramming &lt;code>I&lt;/code>nterface 首字母的缩写，直译是：程序之间的接口。&lt;/p>
+&lt;h1 id="chrome-devtools">Chrome DevTools&lt;/h1>
+&lt;p>本文为转载，稍作修改不影响基本内容。&lt;/p>
+&lt;p>文章链接：https://blog.csdn.net/duleilewuhen/article/details/135542760&lt;/p>
+&lt;p>版权声明：遵循&lt;a class="link" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"
+> CC 4.0 BY-SA &lt;/a>版权协议。&lt;/p>
+&lt;h2 id="一概述">一、概述&lt;/h2>
+&lt;p>在网页 &lt;code>鼠标右击-检查&lt;/code> 或者 &lt;code>F12&lt;/code> 打开DevTools，Chrome DevTools 主要包含以下10个部分：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_2.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align:center">序号&lt;/th>
+&lt;th style="text-align:left">面板&lt;/th>
+&lt;th style="text-align:left">说明&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align:center">1&lt;/td>
+&lt;td style="text-align:left">&lt;code>Device Mode&lt;/code> -设备模式&lt;/td>
+&lt;td style="text-align:left">打造移动设备优先的完全自适应式网站。注意： &lt;strong>该模式不可替代真实设备测试&lt;/strong>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">2&lt;/td>
+&lt;td style="text-align:left">&lt;code>Elements&lt;/code> -元素面板&lt;/td>
+&lt;td style="text-align:left">元素面板，查看Web页面的HTML与CSS，最重要的是可以双击元素，对当前页面进行修改&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">3&lt;/td>
+&lt;td style="text-align:left">&lt;code>Console&lt;/code> -控制台面板&lt;/td>
+&lt;td style="text-align:left">控制台面板。在这里可以查看到 JS 的错误信息，也可以执行键入的JS脚本&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">4&lt;/td>
+&lt;td style="text-align:left">&lt;code>Sources&lt;/code> -源代码面板&lt;/td>
+&lt;td style="text-align:left">要用于查看web应用的资源列表和查看及调试js代码&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">5&lt;/td>
+&lt;td style="text-align:left">&lt;code>Network&lt;/code> -网络面板&lt;/td>
+&lt;td style="text-align:left">页面中各种资源请求的情况。&lt;br/>这里能看到资源的名称、状态、使用的协议、资源类型、资源大小、资源时间线等情况&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">6&lt;/td>
+&lt;td style="text-align:left">&lt;code>Performance&lt;/code> -性能面板&lt;/td>
+&lt;td style="text-align:left">页面各项性能指标的火焰图。这里能看到白屏时间、FPS、资源加载时间线、内存变化曲线等等信息&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">7&lt;/td>
+&lt;td style="text-align:left">&lt;code>Memory&lt;/code> -内存面板&lt;/td>
+&lt;td style="text-align:left">可以记录某个时刻的页面内存情况，一般用于分析内存泄露&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">8&lt;/td>
+&lt;td style="text-align:left">&lt;code>Application&lt;/code> -应用面板&lt;/td>
+&lt;td style="text-align:left">记录Web页面加载的所有资源信息，包括存储数据、缓存数据、图片、字体、JS脚本、CSS样式表等&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">9&lt;/td>
+&lt;td style="text-align:left">&lt;code>Security&lt;/code> -安全面板&lt;/td>
+&lt;td style="text-align:left">安全面板，查看Web页面的安全和认证情况，确保网站上正确地实现了HTTPS&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">10&lt;/td>
+&lt;td style="text-align:left">Customize and control DevTools&lt;/td>
+&lt;td style="text-align:left">主菜单&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="二设备模式device-mode">二、设备模式（Device Mode）&lt;/h2>
+&lt;h3 id="21-面板概述">2.1 面板概述&lt;/h3>
+&lt;p>使用 Chrome DevTools 的 Device Mode 打造移动设备优先的完全自适应式网站，切换 Device Mode 按钮可以打开或关闭 Device Mode。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_3.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>通过该视图控件，你可以设定下面两种模式：&lt;/p>
+&lt;ol>
+&lt;li>
+&lt;p>&lt;strong>自适应。&lt;/strong> 使视口可以通过任意一侧的大手柄随意调整大小&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>特定设备。&lt;/strong> 将视口锁定为特定设备确切的视口大小，并模拟特定设备特性&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_4.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h3 id="22-设备切换">2.2 设备切换&lt;/h3>
+&lt;p>默认是pc端的显示方式，点击后以移动端格式显示，再次点击便退回到pc端显示格式。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_5.gif"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h2 id="三元素面板elements">三、元素面板（Elements）&lt;/h2>
+&lt;h3 id="31-面板概述">3.1 面板概述&lt;/h3>
+&lt;p>Chrome DevTools 的 Elements 可帮助您深入了解和调试网页的HTML、CSS和 JavaScript。其可用于查看或修改HTML元素的属性、编辑DOM、编辑CSS属性、监听事件、断点等。也可以直接点击元素进行CSS、html修改。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_6.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h3 id="32-编辑样式">3.2 编辑样式&lt;/h3>
+&lt;p>使用 &lt;code>Styles&lt;/code> 窗格可以修改与元素关联的 CSS 样式，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_7.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="321-添加启用和停用-css-类">3.2.1 添加、启用和停用 CSS 类&lt;/h4>
+&lt;p>点击 &lt;code>.cls&lt;/code> 按钮可以查看与当前选定元素关联的所有 CSS 类。 从这里，可以执行以下操作：启用或停用当前与元素关联的类、向元素添加新类，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_8.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="322-添加或移除动态样式">3.2.2 添加或移除动态样式&lt;/h4>
+&lt;p>我们可以在元素上手动设置动态伪类选择器，例如 :active、:focus、:hover 和 :visited。可以通过两种方式在元素上设置动态状态：&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>在 Elements 面板内右键点击某个元素，然后从菜单中选择目标伪类，将其启用或停用。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_9.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>在 Elements 面板中选择元素，然后在 Styles 窗格中点击 :hov 按钮，使用复选框启用或停用当前选定元素的选择器。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_10.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h4 id="323-快速向样式规则添加背景色或颜色">3.2.3 快速向样式规则添加背景色或颜色&lt;/h4>
+&lt;p>Styles窗格提供了一个用于向样式规则快速添加 text-shadow、box-shadow、color和 background-color 声明的快捷方式。样式规则的右下角有一个由三个点组成的图标。您需要将鼠标悬停到样式规则上才能看到这个图标：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_11.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>将鼠标悬停到此图标上可以调出添加 text-shadow、box-shadow、color 和 background-color 声明的快捷方式。&lt;/p>
+&lt;h4 id="324-使用-color-picker-修改颜色">3.2.4 使用 Color Picker 修改颜色&lt;/h4>
+&lt;p>要打开 Color Picker，请在 Styles 窗格中查找一个定义颜色的 CSS 声明（例如 color: blue）。 声明值的左侧有一个带颜色的小正方形。 正方形的颜色与声明值匹配。 点击小正方形可以打开 Color Picker：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_12.jpeg"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>您可以通过多种方式与 Color Picker 交互：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_13.jpeg"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;ol>
+&lt;li>
+&lt;p>&lt;strong>取色器。&lt;/strong> 通过鼠标悬停到某种颜色上去获取颜色值。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>当前颜色。&lt;/strong> 当前值的可视表示。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>当前值。&lt;/strong> 当前颜色的十六进制、RGBA 或 HSL 表示。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>调色板。&lt;/strong> 当前生成的几组颜色。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>着色和阴影选择器。&lt;/strong>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>色调选择器。&lt;/strong>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>不透明度选择器。&lt;/strong>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>颜色值选择器。&lt;/strong> 点击可以在 RGBA、HSL 和十六进制之间切换。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>调色板选择器。&lt;/strong> 点击可以选择不同的模板。&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h3 id="33-编辑-dom">3.3 编辑 DOM&lt;/h3>
+&lt;p>Elements 面板中的 DOM 树视图可以显示当前网页的 DOM 结构，通过 DOM 更新实时修改页面的内容和结构。&lt;/p>
+&lt;h4 id="331-查看元素事件侦听器">3.3.1 查看元素事件侦听器&lt;/h4>
+&lt;p>在 Event Listeners 窗格中查看与 DOM 节点关联的JavaScript事件侦听器，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_14.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>启用 Ancestors 复选框时查看祖先实体事件侦听器，即除了当前选定节点的事件侦听器外，还会显示其祖先实体的事件侦听器&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>启用 Framework listeners 复选框时查看框架侦听器，DevTools 会自动解析事件代码的框架或内容库封装部分，然后告诉您实际将事件绑定到代码中的位置。&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="四控制台面板console">四、控制台面板（Console）&lt;/h2>
+&lt;p>在开发期间，可以使用控制台面板记录诊断信息，或者使用它作为 shell 在页面上与 JavaScript 交互，可以查看错误信息、打印调试信息、调试js代码，还可以当作JavaScript API查看。&lt;/p>
+&lt;h3 id="41-消息堆叠">4.1 消息堆叠&lt;/h3>
+&lt;p>如果一条消息连续重复，而不是在新行上输出每一个消息实例，控制台将“堆叠”消息并在左侧外边距显示一个数字。此数字表示该消息已重复的次数，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_15.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>如果倾向于为每一个日志使用一个独特的行条目，请在 DevTools 设置中启用 Show timestamps，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_16.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>由于每一条消息的时间戳均不同，因此，每一条消息都将显示在各自的行上，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_17.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h3 id="42-选择执行环境">4.2 选择执行环境&lt;/h3>
+&lt;p>以下屏幕截图中以蓝色突出显示的下拉菜单称为 Execution Context Selector&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_18.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>通常，会看到此环境设置为 top（页面的顶部框架）。其他框架和扩展程序在其自身的环境中运行。要使用这些其他环境，就需要从下拉菜单中选中它们。例如，如果要查看 &lt;code>&amp;lt;iframe&amp;gt;&lt;/code> 元素的日志输出，并修改该环境中存在的某个变量，就需要从 Execution Context Selector 下拉菜单中选中该元素。&lt;/p>
+&lt;h2 id="五源代码面板sources">五、源代码面板（Sources）&lt;/h2>
+&lt;p>在源代码面板中设置断点来调试 JavaScript ，或者通过Workspaces（工作区）连接本地文件来使用开发者工具的实时编辑器。调试JavaScript，保存在DevTools中所做的更改，保存并运行JavaScript片段，并将您在DevTools中所做的更改保存到磁盘。也用来查看加载的各种资源文件，比如js、css、图片等。&lt;/p>
+&lt;h3 id="51-面板概述">5.1 面板概述&lt;/h3>
+&lt;p>打开Source面板，我们就会看到如下界面：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_19.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>根据上图三个区域对应分别是：资源区、工作区、控制台，其中，资源区分为如下部分：&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align:left">名称&lt;/th>
+&lt;th style="text-align:left">描述&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align:left">Page&lt;/td>
+&lt;td style="text-align:left">展示当前Web页面所包含的资源文件，在这里对工作区中的代码进行修改并不会保留，刷新页面就会重置&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">Filesystem&lt;/td>
+&lt;td style="text-align:left">当我们的Web页面在本地时，我们就可以通过Filesystem选项卡，将本地项目文件夹添加到DevTools的工作区，&lt;br/>以直接将对页面的修改保存到本地，还提供对本地文件进行管理（添加文件、删除文件、修改文件等）。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">Overrides&lt;/td>
+&lt;td style="text-align:left">&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">Contentscript&lt;/td>
+&lt;td style="text-align:left">用于存放的是Chrome扩展的“注入”页面的JS脚本的独立空间&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:left">Snippets&lt;/td>
+&lt;td style="text-align:left">可以在这里创建代码片段，并独立运行和调试，刷新页面不会丢失&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>而在工作区中，我们点击行号可以添加/移除断点，在断点上打开右键菜单可以禁用断点，以及设置断点触发条件进行编辑（比如可以设置断点在程序循环多少次后触发）&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_20.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>而控制区这里提供有调试操作按钮，以及一些调试信息的显示，顶部的几个按钮便是调试代码的核心按钮：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_21.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>上图调试按钮红框内，从左到右，各个图标表示的功能分别为：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_22.gif"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_23.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>下面我们介绍一下调试按钮下面的各项功能&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th style="text-align:center">名称&lt;/th>
+&lt;th style="text-align:center">描述&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td style="text-align:center">Watch&lt;/td>
+&lt;td style="text-align:center">跟踪监控变量，点击&amp;quot;+&amp;ldquo;号添加变量名。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">Call Stack&lt;/td>
+&lt;td style="text-align:center">函数调用栈，显示执行路径。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">Scope&lt;/td>
+&lt;td style="text-align:center">查看属性作用域。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">Beakpoints&lt;/td>
+&lt;td style="text-align:center">查看属性作用域。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">XHR/fetch Breakpoints&lt;/td>
+&lt;td style="text-align:center">当XHR的请求URL包含某一特定的字符串时所触发的断点。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">DOM Breakpoints&lt;/td>
+&lt;td style="text-align:center">当改变一个节点或其子元素时所触发的断点。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">Global Listeners&lt;/td>
+&lt;td style="text-align:center">全局监听器，绑定在 window 对象上的事件。&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td style="text-align:center">Event Listener Breakpoints&lt;/td>
+&lt;td style="text-align:center">事件发生时所触发的断点。&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h3 id="52-格式化混淆代码">5.2 格式化混淆代码&lt;/h3>
+&lt;p>在某些情况下，我们需要对混淆的代码做一定的调试，但这是我们看到的代码是乱成一团，毫无格式可言：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_24.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>那我们可以点击下方的格式化按钮对代码进行格式化：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_25.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h3 id="52-断点调试">5.2 断点调试&lt;/h3>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_26.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="521-代码行断点">5.2.1 代码行断点&lt;/h4>
+&lt;p>点击 Sources 选项卡，打开包含您想要调试的代码行的文件并找到该代码行，点击左边的行号，这样一个蓝色图标就显示在行号上，表明该代码行设置好断点了。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_27.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="522-条件代码行断点">5.2.2 条件代码行断点&lt;/h4>
+&lt;p>当我们知道需要调试的代码的确切位置且在满足条件下才调试的时候，使用条件代码行断点。想要设置条件的代码行断点，这就需要点击 Sources 选项卡，打开包含想要调试的代码行的文件并找到该代码行，右键点击左边的行号，选择添加条件断点。然后代码行下面会显示一个对话框，在对话框中输入你的条件，按Enter激活断点，行号上出现橙色图标。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_28.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="523-事件监听器断点">5.2.3 事件监听器断点&lt;/h4>
+&lt;p>当想要暂停事件侦听器代码时，使用事件侦听器断点。想要设置事件监听器断点，这就需要点击 Sources 选项卡，展开 “Event Listener Breakpoints” 窗格（DevTools显示事件类别），选中这些类别中的一个可以暂停该类别的任何事件，或者展开类别并检查特定事件。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_29.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h4 id="524-异常断点">5.2.4 异常断点&lt;/h4>
+&lt;p>当您想暂停引发捕获或未捕获异常的代码行时，使用异常断点。想要设置异常断点，就需要点击 Sources 选项卡，点击暂停，启用后变成蓝色。如果除了未捕获的异常外，还想暂停捕获的异常，请选中 “Pause on caught exceptions” 复选框。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_30.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h2 id="六network-面板">六、Network 面板&lt;/h2>
+&lt;h3 id="61-面板概述">6.1 面板概述&lt;/h3>
+&lt;p>每个文件的加载、请求的发送都是一次网络交互，在Network面板中能够看到所需资源文件是否被加载、请求的接口到底返回了没有、能够知道哪个资源没载完从而导致整个web的呈现等等。Netwrok面板中会记录应用程序的每一次网络交互信息，每次交互的详细时间、HTTP请求头和响应头、cookies、WebSocket的数据等等……按区域划分大概分为如下几个区域：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_31.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>Controls&lt;/code> - 控制 Network 功能选项，以及一些展示外观&lt;/li>
+&lt;li>&lt;code>Filters&lt;/code> - 控制在 Requests Table 中显示哪些类型的资源&lt;/li>
+&lt;li>&lt;code>Overview&lt;/code> - 此图表显示了资源检索时间的时间线。如果看到多条竖线堆叠在一起，则说明这些资源被同时检索&lt;/li>
+&lt;li>&lt;code>Requests Table&lt;/code> - 此表格列出了检索的每一个资源。 默认情况下，此表格按时间顺序排序，最早的资源在顶部。点击资源的名称可以显示更多信息。 提示：右键点击 Timeline 以外的任何一个表格标题可以添加或移除信息列&lt;/li>
+&lt;li>&lt;code>Summary&lt;/code> - 可以一目了然地看到页面的请求总数、传输的数据总量、加载时间&lt;/li>
+&lt;/ul>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/0.jpg"
+width="834"
+height="293"
+srcset="https://xiaoxiano.github.io/p/api-test/0_hua9512b1a1e45ade4e3faab761d1fd8aa_86901_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/0_hua9512b1a1e45ade4e3faab761d1fd8aa_86901_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="284"
+data-flex-basis="683px"
+>&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;code>preserve log&lt;/code> - 保留上一个页面接口调用信息，默认情况下跳转、重定向会清空前一个页面的网络请求&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Disable cache&lt;/code> - 浏览器会绕过本地缓存，强制每次请求都从服务器重新加载最新的网页文件、样式表（CSS）和脚本（JS）等资源&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h3 id="62-requests-table-区域">6.2 Requests Table 区域&lt;/h3>
+&lt;p>标题栏的对应描述：&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;code>Name&lt;/code> &lt;strong>(名称)&lt;/strong> : 资源的名称。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Status&lt;/code> &lt;strong>(状态)&lt;/strong> : HTTP 状态代码。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Type&lt;/code> &lt;strong>(类型)&lt;/strong> : 请求的资源的 MIME 类型。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Initiator&lt;/code> &lt;strong>(发起)&lt;/strong> : 发起请求的对象或进程。它可能有以下几种值：&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;code>Parser&lt;/code> &lt;strong>(解析器)&lt;/strong> : Chrome 的 HTML 解析器发起了请求。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Redirect&lt;/code> &lt;strong>(重定向)&lt;/strong> : HTTP 重定向启动了请求。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Script&lt;/code> &lt;strong>(脚本)&lt;/strong> : 脚本启动了请求。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Other&lt;/code> &lt;strong>(其他)&lt;/strong> : 一些其他进程或动作发起请求，例如用户点击链接跳转到页面，或在地址栏中输入网址。&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Size&lt;/code> &lt;strong>(大小)&lt;/strong> : 响应头的大小（通常是几百字节）加上响应数据，由服务器提供。&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Time&lt;/code> &lt;strong>(时间)&lt;/strong> : 总持续时间，从请求的开始到接收响应中的最后一个字节&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;code>Timeline/Waterfall&lt;/code> &lt;strong>(时间轴)&lt;/strong> : 显示所有网络请求的可视化统计信息&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h3 id="63-查看-http-相关信息">6.3 查看 HTTP 相关信息&lt;/h3>
+&lt;h4 id="631-查看网络请求的参数">6.3.1 查看网络请求的参数&lt;/h4>
+&lt;p>可以通过点击 &lt;code>query string parameters&lt;/code> (查询字符串参数)旁边的 &lt;code>view URL encoded&lt;/code> (查看 URL 编码)或 &lt;code>view decoded&lt;/code> (查看解码)链接，查看 URL 编码或解码格式的 &lt;code>query string parameters&lt;/code> (查询字符串参数)。在使用 postman 复制相关入参时尤其实用。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_32.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h2 id="七performance-模块">七、Performance 模块&lt;/h2>
+&lt;h3 id="71-面板概述">7.1 面板概述&lt;/h3>
+&lt;p>在 Performance 面板可以查看页面加载过程中的详细信息，比如在什么时间开始做什么事情，耗时多久等等。相较于 Network 面板，不仅可以看到通过网络加载资源的信息，还能看到解析 JS、计算样式、重绘等页面加载的方方面面的信息，如下图所示：&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_33.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;ol>
+&lt;li>
+&lt;p>录制一段时间&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>重启页面，录制整个页面加载的过程。比较常用&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>清除这一次性能录制的记录&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>上传页面性能录制的数据&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>下载页面性能录制的数据&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>多次录制时可选择要展示的性能记录&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>是否捕捉页面加载过程的截图&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>是否记录内存变化&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>垃圾回收，点击了即进行一次垃圾回收&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;h2 id="八memory-面板">八、Memory 面板&lt;/h2>
+&lt;p>记录页面跟随时间的内存使用情况，如果需要比时间轴面板提供的更多信息，可以使用“配置”面板，例如跟踪内存泄漏。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_34.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h2 id="九application-面板">九、Application 面板&lt;/h2>
+&lt;p>查看一些本地存储、会话存储、已索引数据库、Cookie、缓存、帧等。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_35.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;h2 id="十security-面板">十、Security 面板&lt;/h2>
+&lt;p>调试当前网页的安全和认证等问题。&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/assets/0_36.png"
+loading="lazy"
+alt="在这里插入图片描述"
+>&lt;/p>
+&lt;p>如果网页是安全的，则会显示这样一条消息：This page is secure (valid HTTPS).。通过点击View certificate可以查看main origin的服务器证书信息。如果网页是不安全的，则会显示：This page is not secure.。&lt;/p>
+&lt;h1 id="postman">Postman&lt;/h1>
+&lt;p>&lt;a class="link" href="https://postman.xiniushu.com/" target="_blank" rel="noopener"
+>postman中文文档&lt;/a>&lt;/p>
+&lt;p>&lt;strong>界面导航说明&lt;/strong>
+&lt;img src="https://xiaoxiano.github.io/p/api-test/1.png"
+width="958"
+height="505"
+srcset="https://xiaoxiano.github.io/p/api-test/1_hua5dba7d0290429ab5e2421ded386b7d2_112466_480x0_resize_box_3.png 480w, https://xiaoxiano.github.io/p/api-test/1_hua5dba7d0290429ab5e2421ded386b7d2_112466_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="189"
+data-flex-basis="455px"
+>&lt;/p>
+&lt;p>&lt;strong>请求：&lt;/strong>&lt;/p>
+&lt;p>params：get请求传参。&lt;/p>
+&lt;p>Authrization：鉴权&lt;/p>
+&lt;p>Headers：请求头&lt;/p>
+&lt;p>　　accept:客户端接收的数据类型。&lt;/p>
+&lt;p>　　content-type:客户端发送给服务器的数据类型&lt;/p>
+&lt;p>　　user-agent:客户端的类型&lt;/p>
+&lt;p>　　xmlhttprequest:异步请求&lt;/p>
+&lt;p>Body：Post请求传参&lt;/p>
+&lt;p>　　none：没有参数&lt;/p>
+&lt;p>　　form-data：文件上传（包含键值对和文件上传）&lt;/p>
+&lt;p>　　x-www-from-urlencodeed：表单请求（键值对）&lt;/p>
+&lt;p>　　raw：使用原始数据格式请求（JSON，XML，HTML，Text，Javascript）&lt;/p>
+&lt;p>　　binary：二进制文件上传。&lt;/p>
+&lt;p>Pre-request-script：请求之前的脚本。&lt;/p>
+&lt;p>Tests；请求之后的脚本。&lt;/p>
+&lt;p>Setting：设置&lt;/p>
+&lt;p>Cookies：用于自动管理Cookie的功能&lt;/p>
+&lt;p>&lt;strong>响应：&lt;/strong>&lt;/p>
+&lt;p>Body：返回的信息&lt;/p>
+&lt;p>　　Pretty（各种格式查看返回数据）&lt;/p>
+&lt;p>　　Raw（文本格式）&lt;/p>
+&lt;p>　　Preview（网页）&lt;/p>
+&lt;p>Cookie：响应Cookie&lt;/p>
+&lt;p>token鉴权码：&lt;/p>
+&lt;p>　　csrf_token：一般情况下有效期是7-15天。&lt;/p>
+&lt;p>　　access_token：一般情况下有效期是10分钟-2小时&lt;/p>
+&lt;p>Headers：响应头&lt;/p>
+&lt;p>TestResults：测试结果&lt;/p>
+&lt;p>200 响应码&lt;/p>
+&lt;h1 id="get-请求">GET 请求&lt;/h1>
+&lt;ol>
+&lt;li>GET 请求基本操作&lt;/li>
+&lt;/ol>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/3.jpg"
+width="780"
+height="276"
+srcset="https://xiaoxiano.github.io/p/api-test/3_huea8564f558db9e40cdb712e1531d4db4_15474_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/3_huea8564f558db9e40cdb712e1531d4db4_15474_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="282"
+data-flex-basis="678px"
+>&lt;/p>
+&lt;p>（1）点击主界面「+」号，新建一个请求页&lt;/p>
+&lt;p>（2）选择 GET 请求命令&lt;/p>
+&lt;p>（3）输入 API 地址&lt;/p>
+&lt;p>在 GoRest API 设计中 GET 请求无需鉴权，所有我们直接点击「Send」即可远程调取服务器信息。&lt;/p>
+&lt;p>如果我们只想看调取其中一位用户的信息应该怎么办呢？我们可以在 API URL 中带上参数。&lt;/p>
+&lt;ol start="2">
+&lt;li>带参数的 GET 请求&lt;/li>
+&lt;/ol>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/5.jpg"
+width="780"
+height="266"
+srcset="https://xiaoxiano.github.io/p/api-test/5_hu61bc7237f03831ddaeca34567e20c96d_16924_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/5_hu61bc7237f03831ddaeca34567e20c96d_16924_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="293"
+data-flex-basis="703px"
+>&lt;/p>
+&lt;p>如果我们想查询 ID 为 2043 的用户信息，我们只需要在请求页面中的 Params(参数) 标签页的 KEY - VALUE 内填写对应的参数即可，之后 Postman 会自动在 API URL 中生成你填写的参数，使 URL 带上参数 GET 请求。&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://gorest.co.in/public/v1/users?id=2043
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>设置完成后，点击「Send」&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/6.jpg"
+width="780"
+height="588"
+srcset="https://xiaoxiano.github.io/p/api-test/6_hua01f77d100f45c448c354a8248c0cdc6_27052_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/6_hua01f77d100f45c448c354a8248c0cdc6_27052_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="132"
+data-flex-basis="318px"
+>&lt;/p>
+&lt;p>我们可以看到，返回值中仅包含我们请求的 user id 为 2043 的用户信息。&lt;/p>
+&lt;ol start="3">
+&lt;li>GET 请求中的多条件查询&lt;/li>
+&lt;/ol>
+&lt;p>有时，我们需要使用 API 进行多条件查询操作，比如想找 &lt;code>name&lt;/code> 值为 &lt;code>kalacloud.com&lt;/code> ，同时 &lt;code>gender&lt;/code> 值为 &lt;code>male&lt;/code> 的用户。（特别提示：此格式是通用写法，但最终要看 API 的开发者如何约定调用方式）&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">BaseURL + ResourceName + ? + key1 = value1 + &amp;amp; + key 2 = value 2 ……
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>主 URL 之后使用 &lt;code>?&lt;/code> 连接参数，参数与参数之间使用 &lt;code>&amp;amp;&lt;/code> 连接符连接。&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://gorest.co.in/public-api/users/?name=kalacloud.com&amp;amp;gender=male
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/7.jpg"
+width="780"
+height="279"
+srcset="https://xiaoxiano.github.io/p/api-test/7_hu069cf5c74c5591848496c4d99804f130_19196_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/7_hu069cf5c74c5591848496c4d99804f130_19196_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="279"
+data-flex-basis="670px"
+>&lt;/p>
+&lt;p>当然，我们可以直接在 Postman 的 Params 中直接填写 KEY - VALUE&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/8.jpg"
+width="780"
+height="230"
+srcset="https://xiaoxiano.github.io/p/api-test/8_hu75397afa6c0d3767ce56a8662b2c88df_11487_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/8_hu75397afa6c0d3767ce56a8662b2c88df_11487_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="339"
+data-flex-basis="813px"
+>&lt;/p>
+&lt;p>让 Postman 帮我们生成，然后点击「Send」&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/9.jpg"
+width="780"
+height="797"
+srcset="https://xiaoxiano.github.io/p/api-test/9_huadee4e48b5745e802653f0461771db4b_34515_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/9_huadee4e48b5745e802653f0461771db4b_34515_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="97"
+data-flex-basis="234px"
+>&lt;/p>
+&lt;p>可以看到 API GET 调取了我们设定的两个 VALUE 值的 data 信息。&lt;/p>
+&lt;p>特别提示，你可以点击右上角的「Bulk Edit」进行参数的批量编辑&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/10.jpg"
+width="780"
+height="366"
+srcset="https://xiaoxiano.github.io/p/api-test/10_hub64c0fcc57537599cc9a711fa7c58fa5_18468_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/10_hub64c0fcc57537599cc9a711fa7c58fa5_18468_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="213"
+data-flex-basis="511px"
+>&lt;/p>
+&lt;h1 id="post-请求">POST 请求&lt;/h1>
+&lt;p>&lt;strong>POST 方式一：模仿浏览器&lt;/strong>&lt;/p>
+&lt;p>在发送一个get请求之后，postman会自动保存cookis，我们只需复制 Payload 的数据格式到 body ，复制 x-csrf-token 到 Headers ，发送这个 POST 请求&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/003.jpg"
+width="923"
+height="645"
+srcset="https://xiaoxiano.github.io/p/api-test/003_hub0105dd4f86ead28a533442657c21c31_222168_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/003_hub0105dd4f86ead28a533442657c21c31_222168_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="143"
+data-flex-basis="343px"
+>&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/605.jpg"
+width="1023"
+height="763"
+srcset="https://xiaoxiano.github.io/p/api-test/605_hu72141687809da2e9ab3ad09322a16397_193749_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/605_hu72141687809da2e9ab3ad09322a16397_193749_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="134"
+data-flex-basis="321px"
+>&lt;/p>
+&lt;p>&lt;a class="link" href="https://www.apifox.cn/help/app/best-practices/csrf-token" target="_blank" rel="noopener"
+>自动方式可以参考&lt;/a>&lt;/p>
+&lt;p>&lt;strong>POST 方式二：鉴权&lt;/strong>
+在 Authorization 中添加鉴权方式和密钥，postman会自动添加到Headers，按照api写入所需body，发送这个 POST 请求&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/905.jpg"
+width="1029"
+height="424"
+srcset="https://xiaoxiano.github.io/p/api-test/905_hua2cd1a8058bf2fb52d6ae553c1da31ce_121459_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/905_hua2cd1a8058bf2fb52d6ae553c1da31ce_121459_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="242"
+data-flex-basis="582px"
+>&lt;/p>
+&lt;h1 id="用-postman-发送第一个-put-更新请求">用 Postman 发送第一个 PUT 更新请求&lt;/h1>
+&lt;p>PUT 请求一般用于更新服务器已有资源，如果服务器中没有对应的资源，那么 PUT 会创建相应的资源（特别提醒：虽然 PUT 有创建新资源的功能，但是否能创建成功，最终取决于你调用的 API 是否支持此功能）&lt;/p>
+&lt;p>打开你的 Postman 我们来创建一个 PUT 请求。&lt;/p>
+&lt;ul>
+&lt;li>
+&lt;p>点击「+」号，新建一个请求页&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>请求类型选择「PUT」&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>根据第6节我们使用 POST 请求创建的资源 ID 为 &lt;code>1475&lt;/code> ，又根据 GoRest API 的文档得知，修改资源的 API 地址为&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://gorest.co.in/public/v1/users/{{ID}}
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>，所以我们要使用 PUT 修改 ID 为 1475 资源的请求地址应该写：&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">https://gorest.co.in/public/v1/users/1475
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>
+&lt;p>选择在 &lt;code>Body&lt;/code> 标签中填写 JSON 格式的资源修改信息。我们将 &lt;code>1475&lt;/code> 中的邮箱由&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">JiangChuan@kalacloud.com
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>修改为 &lt;code>Hi@kalacloud.com&lt;/code>，所以我们在 Body 中填写以下代码。&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-fallback" data-lang="fallback">&lt;span class="line">&lt;span class="cl">{
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &amp;#34;name&amp;#34;: &amp;#34;kalacloud&amp;#34;,
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &amp;#34;gender&amp;#34;: &amp;#34;Male&amp;#34;,
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &amp;#34;email&amp;#34;: &amp;#34;Hi@kalacloud.com&amp;#34;,
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &amp;#34;status&amp;#34;: &amp;#34;Active&amp;#34;
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">}
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>选择 Auth 标签，进行 API 鉴权，鉴权方法详见本文第6节《使用 Postman 对 API 鉴权》&lt;/li>
+&lt;li>点击 「Send」发送 PUT 请求&lt;/li>
+&lt;/ul>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/api-test/17.jpg"
+width="780"
+height="588"
+srcset="https://xiaoxiano.github.io/p/api-test/17_hueefed72c682fb492266139d2e0ca7c93_28056_480x0_resize_q75_box.jpg 480w, https://xiaoxiano.github.io/p/api-test/17_hueefed72c682fb492266139d2e0ca7c93_28056_1024x0_resize_q75_box.jpg 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="132"
+data-flex-basis="318px"
+>&lt;/p>
+&lt;ul>
+&lt;li>如上图所示，可以看到红4位置 响应代码返回 200 ，这说明 PUT 请求已经执行成功。&lt;/li>
+&lt;li>返回的 Body 信息中，email 字段已经更新为 &lt;code>Hi@kalacloud.com&lt;/code>&lt;/li>
+&lt;/ul></description></item><item><title>网络请求调试</title><link>https://xiaoxiano.github.io/p/api-test/</link><pubDate>Thu, 04 Aug 2022 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/api-test/</guid><description>&lt;h1 id="api">API&lt;/h1>
 &lt;p>API的英文即 &lt;code>A&lt;/code>pplication &lt;code>P&lt;/code>rogramming &lt;code>I&lt;/code>nterface 首字母的缩写，直译是：程序之间的接口。&lt;/p>
 &lt;h1 id="chrome-devtools">Chrome DevTools&lt;/h1>
 &lt;p>本文为转载，稍作修改不影响基本内容。&lt;/p>
@@ -7205,13 +7917,13 @@ data-flex-basis="392px"
 &lt;/table>&lt;/body>&lt;/html>
 &lt;p>&lt;strong>Activity生命周期&lt;/strong>&lt;/p>
 &lt;p>&lt;img src="https://xiaoxiano.github.io/p/flutter/14.png"
-width="1030"
-height="1250"
-srcset="https://xiaoxiano.github.io/p/flutter/14_huc8ed9721ed893a209efda528a311345b_26410_480x0_resize_box_3.png 480w, https://xiaoxiano.github.io/p/flutter/14_huc8ed9721ed893a209efda528a311345b_26410_1024x0_resize_box_3.png 1024w"
+width="1716"
+height="1788"
+srcset="https://xiaoxiano.github.io/p/flutter/14_hu749abd15b776f67835fed7dc3925eccf_726811_480x0_resize_box_3.png 480w, https://xiaoxiano.github.io/p/flutter/14_hu749abd15b776f67835fed7dc3925eccf_726811_1024x0_resize_box_3.png 1024w"
 loading="lazy"
 class="gallery-image"
-data-flex-grow="82"
-data-flex-basis="197px"
+data-flex-grow="95"
+data-flex-basis="230px"
 >&lt;/p>
 &lt;p>&lt;strong>Activity的启动&lt;/strong>&lt;/p>
 &lt;ol>
@@ -8368,6 +9080,8 @@ data-flex-basis="236px"
 >acme-companion&lt;/a>和示例文档。最后，&lt;a class="link" href="https://github.com/nginx-proxy/nginx-proxy/discussions/1755" target="_blank" rel="noopener"
 >Issues中的实例&lt;/a>可能会有帮助。&lt;/li>
 &lt;/ol></description></item><item><title>常用命令</title><link>https://xiaoxiano.github.io/p/command/</link><pubDate>Thu, 22 Jul 2021 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/command/</guid><description>&lt;h1 id="git">git&lt;/h1>
+&lt;h2 id="工作流">工作流&lt;/h2>
+&lt;p>&lt;a class="link" href="01.png" >01.png&lt;/a>&lt;/p>
 &lt;h2 id="git命令">git命令&lt;/h2>
 &lt;p>&lt;a class="link" href="https://training.github.com/downloads/zh_CN/github-git-cheat-sheet/" target="_blank" rel="noopener"
 >参考官网git备忘表&lt;/a>&lt;/p>
@@ -8533,17 +9247,6 @@ data-flex-basis="236px"
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
-&lt;ul>
-&lt;li>问题&lt;/li>
-&lt;/ul>
-&lt;ol>
-&lt;li>更新被拒绝，因为远程仓库包含您本地尚不存在的提交。&lt;/li>
-&lt;/ol>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git push -u origin +master # 强制push
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="2">
-&lt;li>gitmodules错误&lt;/li>
-&lt;/ol>
-&lt;p>删掉.git和.gitmodules重新初始化更容易。&lt;/p>
 &lt;h2 id="使用">使用&lt;/h2>
 &lt;ul>
 &lt;li>连接仓库&lt;/li>
@@ -8629,7 +9332,8 @@ data-flex-basis="236px"
 &lt;table>
 &lt;thead>
 &lt;tr>
-&lt;th>工具名称&lt;/th>
+&lt;th>名称&lt;/th>
+&lt;th>年份&lt;/th>
 &lt;th>支持平台&lt;/th>
 &lt;th>特点&lt;/th>
 &lt;th>缺点&lt;/th>
@@ -8638,35 +9342,56 @@ data-flex-basis="236px"
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
-&lt;td>Fork&lt;/td>
-&lt;td>Windows、macOS&lt;/td>
-&lt;td>多仓库管理、冲突解决、实时差异对比、分支可视化，支持任务列表与注释&lt;/td>
-&lt;td>pull 二次确认&lt;/td>
-&lt;td>免费（偶尔购买弹窗）&lt;/td>
+&lt;td>TortoiseGit（小乌龟）&lt;/td>
+&lt;td>2008&lt;/td>
+&lt;td>Windows&lt;/td>
+&lt;td>集成在资源管理器右键菜单中，右键文件即可操作&lt;/td>
+&lt;td>复杂操作时体验较差、Pull / Push确认弹窗&lt;/td>
+&lt;td>免费开源&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>SourceTree（本文使用）&lt;/td>
+&lt;td>SourceTree&lt;/td>
+&lt;td>2010&lt;/td>
 &lt;td>Windows、macOS&lt;/td>
-&lt;td>支持默认项目存储路径设置、日志与差异对比&lt;/td>
-&lt;td>有bug&lt;/td>
+&lt;td>经典三栏工作台：左侧是仓库列表、分支树与标签；中间是提交历史树和提交信息；右侧或底部则是文件改动列表与代码 Diff 对比窗口。&lt;/td>
+&lt;td>性能低&lt;/td>
 &lt;td>免费&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>ugit（腾讯）&lt;/td>
+&lt;td>Fork&lt;/td>
+&lt;td>2016&lt;/td>
 &lt;td>Windows、macOS&lt;/td>
-&lt;td>无冲突直接提交，无需先 Pull 再 Push，支持大文件无损下载。&lt;/td>
+&lt;td>经典三栏工作台。优化了交互细节和性能。&lt;/td>
+&lt;td>pull 二次确认&lt;/td>
+&lt;td>免费（有购买弹窗）&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Lazygit&lt;/td>
+&lt;td>2018&lt;/td>
+&lt;td>全平台&lt;/td>
+&lt;td>多面板终端，快捷键操作，极客的效率天花板&lt;/td>
+&lt;td>终端视图、不支持拖拽操作&lt;/td>
+&lt;td>免费开源&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>ugit（腾讯）&lt;/td>
+&lt;td>2019&lt;/td>
+&lt;td>Windows、macOS&lt;/td>
+&lt;td>经典三栏工作台。无冲突时直接提交，无需先 Pull 再 Push，支持大文件无损下载。&lt;/td>
 &lt;td>缺少高级操作&lt;/td>
 &lt;td>免费&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>TortoiseGit（小乌龟）&lt;/td>
-&lt;td>Windows&lt;/td>
-&lt;td>集成在资源管理器右键菜单中操作，单文件右键快速追溯历史&lt;/td>
-&lt;td>Pull / Push确认弹窗&lt;/td>
-&lt;td>免费开源&lt;/td>
+&lt;td>GitButler&lt;/td>
+&lt;td>2023&lt;/td>
+&lt;td>全平台&lt;/td>
+&lt;td>同时在多个分支上工作，无需 checkout 切换分支，每个分支都垂直显示，有自己的暂存区，并独立且同时地提交和暂存，支持拖拽调整分支结构，无需 rebase 改基底&lt;/td>
+&lt;td>偏协作与 PR 流程，轻量同步略显复杂&lt;/td>
+&lt;td>免费&lt;/td>
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
+&lt;h3 id="sourcetree">SourceTree&lt;/h3>
 &lt;ol>
 &lt;li>
 &lt;p>github头像 -&amp;gt; Settings -&amp;gt; Developer settings -&amp;gt; Personal access tokens -&amp;gt; 选择无限日期和全部权限 -&amp;gt; 复制密钥&lt;/p>
@@ -8698,7 +9423,8 @@ data-flex-basis="236px"
 &lt;li>push&lt;/li>
 &lt;/ul>
 &lt;p>下拉框选所有文件 -&amp;gt; 暂存 -&amp;gt; 提交 -&amp;gt; 推送&lt;/p>
-&lt;h2 id="实战">实战&lt;/h2>
+&lt;h2 id="diff">diff&lt;/h2>
+&lt;h2 id="实用操作">实用操作&lt;/h2>
 &lt;h3 id="子仓库">子仓库&lt;/h3>
 &lt;table>
 &lt;thead>
@@ -8710,7 +9436,7 @@ data-flex-basis="236px"
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
-&lt;td>底层原理&lt;/td>
+&lt;td>原理&lt;/td>
 &lt;td>主仓库只存一个指向子仓库特定 Commit 的指针（引用）&lt;/td>
 &lt;td>把子仓库的代码和历史直接合并进主仓库的普通子目录&lt;/td>
 &lt;/tr>
@@ -8765,12 +9491,109 @@ data-flex-basis="236px"
 &lt;ul>
 &lt;li>git rebase&lt;/li>
 &lt;/ul>
+&lt;style type="text/css">
+.box {
+padding: 1.6em;
+padding-top: 1.4em;
+line-height: 1.4em;
+margin-top: 2em;
+margin-bottom: 4em;
+border-radius: 4px;
+color: #444;
+background: #f3ebe850;
+}
+.box-title {
+margin: -18px -18px 12px;
+padding: 4px 18px;
+border-radius: 4px 4px 0 0;
+font-weight: 700;
+color: #fff;
+background: #6ab0de;
+}
+.box.warning .box-title {
+background: #ff6b6b;
+}
+.box.warning {
+background: #ff6b6b4f;
+}
+.box.info .box-title {
+background: #0089e488;
+}
+.box.info {
+background: #0089e41c;
+box-shadow: 3px 3px 5px #0089e410;
+}
+.box.important .box-title {
+background: #f7ec2c;
+}
+.box.important {
+background: #f7ec2c7d;
+}
+.box.tip .box-title {
+background: #a3ffa34d;
+}
+.box.tip {
+background: #a3ffa34d;
+box-shadow: 3px 3px 5px #0089e410;
+}
+.icon-box {
+display: inline-flex;
+align-self: center;
+margin-right: 8px;
+}
+.icon-box img,
+.icon-box svg {
+height: 1em;
+width: 1em;
+fill: currentColor;
+}
+.icon-box img,
+.icon-box.baseline svg {
+top: 0.125em;
+position: relative;
+}
+.box p {
+margin-bottom: 0.6em;
+}
+.box p:first-of-type {
+display: inline;
+}
+.box p:nth-of-type(2) {
+margin-top: 0.6em;
+}
+.box p:last-child {
+margin-bottom: 0;
+}
+&lt;/style>
+&lt;svg width="0" height="0" display="none" xmlns="http://www.w3.org/2000/svg">
+&lt;symbol id="tip-box" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet">
+&lt;path
+d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z"/>
+&lt;/symbol>
+&lt;symbol id="important-box" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet">
+&lt;path
+d="M504 256c0 136.997-111.043 248-248 248S8 392.997 8 256C8 119.083 119.043 8 256 8s248 111.083 248 248zm-248 50c-25.405 0-46 20.595-46 46s20.595 46 46 46 46-20.595 46-46-20.595-46-46-46zm-43.673-165.346l7.418 136c.347 6.364 5.609 11.346 11.982 11.346h48.546c6.373 0 11.635-4.982 11.982-11.346l7.418-136c.375-6.874-5.098-12.654-11.982-12.654h-63.383c-6.884 0-12.356 5.78-11.981 12.654z"/>
+&lt;/symbol>
+&lt;symbol id="warning-box" viewBox="0 0 576 512" preserveAspectRatio="xMidYMid meet">
+&lt;path
+d="M569.517 440.013C587.975 472.007 564.806 512 527.94 512H48.054c-36.937 0-59.999-40.055-41.577-71.987L246.423 23.985c18.467-32.009 64.72-31.951 83.154 0l239.94 416.028zM288 354c-25.405 0-46 20.595-46 46s20.595 46 46 46 46-20.595 46-46-20.595-46-46-46zm-43.673-165.346l7.418 136c.347 6.364 5.609 11.346 11.982 11.346h48.546c6.373 0 11.635-4.982 11.982-11.346l7.418-136c.375-6.874-5.098-12.654-11.982-12.654h-63.383c-6.884 0-12.356 5.78-11.981 12.654z"/>
+&lt;/symbol>
+&lt;symbol id="info-box" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet">
+&lt;path
+d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 110c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"/>
+&lt;/symbol>
+&lt;/svg>&lt;div class="box info" >
+&lt;span class="icon-box baseline">
+&lt;svg>&lt;use href="#info-box">&lt;/use>&lt;/svg>
+&lt;/span>
 &lt;p>绝对不要对公共分支做 Interactive Rebase：因为变基会生成全新的 Commit ID（哈希值），如果别人已经拉取了旧的历史，会导致团队协作出现严重的记录冲突。&lt;/p>
+&lt;/div>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， main 有的新提交，以新的 main 基底
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase main feature
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 合并提交：把多个&amp;#34;fix bug&amp;#34;提交合并成一个功能提交
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase -i HEAD~3
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="公开仓库fork为私有仓库">公开仓库fork为私有仓库&lt;/h3>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="upstream">upstream&lt;/h3>
+&lt;p>示例：公开仓库fork为私有仓库&lt;/p>
 &lt;ol>
 &lt;li>fork一个公开仓库&lt;/li>
 &lt;li>使用github&lt;a class="link" href="https://github.com/new/import" target="_blank" rel="noopener"
@@ -8795,7 +9618,21 @@ data-flex-basis="236px"
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git fetch upstream
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git merge upstream/master
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h1 id="linux">Linux&lt;/h1>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="gitignore">gitignore&lt;/h2>
+&lt;p>gitignore 模板：&lt;a class="link" href="https://github.com/github/gitignore" target="_blank" rel="noopener"
+>.gitignore&lt;/a>&lt;/p>
+&lt;h2 id="问题">问题&lt;/h2>
+&lt;ol>
+&lt;li>更新被拒绝，因为远程仓库包含您本地尚不存在的提交。&lt;/li>
+&lt;/ol>
+&lt;p>本地和远端文件内容一样，但无法拉取、推送，原因是两边的提交历史（Commit ID）不一致（例如：远程初始化了仓库，本地也单独 git init 并提交）&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># -u (--set-upstream)：设置上游分支
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push -u origin master
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="2">
+&lt;li>gitmodules错误&lt;/li>
+&lt;/ol>
+&lt;p>删掉.git和.gitmodules重新初始化更容易。&lt;/p>
+&lt;h1 id="linux">Linux&lt;/h1>
 &lt;h2 id="文件">文件&lt;/h2>
 &lt;ul>
 &lt;li>编辑&lt;/li>
@@ -10104,9 +10941,17 @@ data-flex-basis="205px"
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">.host:/ /mnt/hgfs fuse.vmhgfs-fuse allow_other,defaults 0 0
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="3">
-&lt;li>已挂在到/mnt/hgfs目录&lt;/li>
+&lt;li>列出已挂在到/mnt/hgfs的目录，如 /mnt/hgfs/Downloads&lt;/li>
 &lt;/ol>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">ls -l /mnt/hgfs
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ol start="4">
+&lt;li>复制文件夹&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 复制
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo cp -r &lt;span class="err">&amp;lt;&lt;/span>文件夹路径&amp;gt; &lt;span class="err">&amp;lt;&lt;/span>粘贴路径&amp;gt;
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># root权限改回用户权限（复制到虚拟机的文件）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">sudo chown -R &amp;#34;$USER&amp;#34;:&amp;#34;$USER&amp;#34; &lt;span class="err">&amp;lt;&lt;/span>目标路径&amp;gt;
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="vm-ubuntu克隆">VM Ubuntu克隆&lt;/h2>
 &lt;p>&lt;strong>1. 概念&lt;/strong>&lt;/p>
 &lt;ul>
@@ -10175,7 +11020,7 @@ data-flex-basis="205px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">pyenv install --list # 查看支持安装的版本列表
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">pyenv versions # 查看已安装版本
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">pyenv version # 查看当前版本
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="ubuntu安装go过时待更">Ubuntu安装go（过时待更）&lt;/h2>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h2 id="ubuntu安装go">Ubuntu安装go&lt;/h2>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo apt install snap #安装snap，使用snap更易安装、更新
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo snap install go --classic #安装go
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">sudo vim /etc/profile #编辑profile
