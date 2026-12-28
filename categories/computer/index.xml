@@ -8370,7 +8370,15 @@ data-flex-basis="236px"
 >Issues中的实例&lt;/a>可能会有帮助。&lt;/li>
 &lt;/ol></description></item><item><title>常用命令</title><link>https://xiaoxiano.github.io/p/command/</link><pubDate>Thu, 22 Jul 2021 00:00:00 +0000</pubDate><guid>https://xiaoxiano.github.io/p/command/</guid><description>&lt;h1 id="git">git&lt;/h1>
 &lt;h2 id="工作流">工作流&lt;/h2>
-&lt;p>&lt;a class="link" href="01.png" >01.png&lt;/a>&lt;/p>
+&lt;p>&lt;img src="https://xiaoxiano.github.io/p/command/01.png"
+width="3129"
+height="1244"
+srcset="https://xiaoxiano.github.io/p/command/01_hu43e66b845cede00ed778375d9bd65931_271485_480x0_resize_box_3.png 480w, https://xiaoxiano.github.io/p/command/01_hu43e66b845cede00ed778375d9bd65931_271485_1024x0_resize_box_3.png 1024w"
+loading="lazy"
+class="gallery-image"
+data-flex-grow="251"
+data-flex-basis="603px"
+>&lt;/p>
 &lt;h2 id="git命令">git命令&lt;/h2>
 &lt;p>&lt;a class="link" href="https://training.github.com/downloads/zh_CN/github-git-cheat-sheet/" target="_blank" rel="noopener"
 >参考官网git备忘表&lt;/a>&lt;/p>
@@ -8536,7 +8544,7 @@ data-flex-basis="236px"
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
-&lt;h2 id="使用">使用&lt;/h2>
+&lt;h2 id="git使用">git使用&lt;/h2>
 &lt;ul>
 &lt;li>连接仓库&lt;/li>
 &lt;/ul>
@@ -8584,13 +8592,13 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
 &lt;li>首次拉取远端仓库（本地无代码）&lt;/li>
 &lt;/ul>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git clone &lt;span class="err">&amp;lt;&lt;/span>你的GitHub仓库URL&amp;gt;
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl">git clone &lt;span class="err">&amp;lt;&lt;/span>仓库URL&amp;gt;
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
 &lt;li>拉取远端仓库（后续协作）&lt;/li>
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 将本地修改加入暂存区并提交
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git add .
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git commit -m &amp;#34;完成某功能&amp;#34;
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git commit -m &amp;#34;msg&amp;#34;
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 查看有哪些分支（可选）
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git ls-remote --heads origin
@@ -8599,10 +8607,10 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --rebase 先远程更新原始代码 -&amp;gt; 再用暂存区更新代码
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X ours 先远程与暂存区合并（冲突部分用本地覆盖）-&amp;gt; 再更新原始代码
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --no-rebase -X theirs 先远程与暂存区合并（冲突部分用远端覆盖）-&amp;gt; 再更新原始代码
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull --rebase origin main
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull --rebase origin master
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 无冲突再推送
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push origin main
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push origin master
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
 &lt;li>拉取远端仓库（临时切换分支）&lt;/li>
 &lt;/ul>
@@ -8613,7 +8621,7 @@ data-flex-basis="236px"
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git ls-remote --heads origin
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 拉取远程代码（例如紧急切分支修Bug）
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull origin main
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git pull origin master
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 把刚才藏起来的代码恢复
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git stash pop
@@ -8643,7 +8651,7 @@ data-flex-basis="236px"
 &lt;td>2010&lt;/td>
 &lt;td>Windows、macOS&lt;/td>
 &lt;td>经典三栏工作台：左侧是仓库列表、分支树与标签；中间是提交历史树和提交信息；右侧或底部则是文件改动列表与代码 Diff 对比窗口。&lt;/td>
-&lt;td>性能低&lt;/td>
+&lt;td>性能低、diff窗口太小&lt;/td>
 &lt;td>免费&lt;/td>
 &lt;/tr>
 &lt;tr>
@@ -8658,8 +8666,8 @@ data-flex-basis="236px"
 &lt;td>Lazygit&lt;/td>
 &lt;td>2018&lt;/td>
 &lt;td>全平台&lt;/td>
-&lt;td>多面板终端，快捷键操作，极客的效率天花板&lt;/td>
-&lt;td>终端视图、不支持拖拽操作&lt;/td>
+&lt;td>多面板终端，快捷键操作，极客的效率工具&lt;/td>
+&lt;td>不支持多仓库管理、终端视图导致分支图和diff体验不佳、不支持拖拽操作&lt;/td>
 &lt;td>免费开源&lt;/td>
 &lt;/tr>
 &lt;tr>
@@ -8674,13 +8682,27 @@ data-flex-basis="236px"
 &lt;td>GitButler&lt;/td>
 &lt;td>2023&lt;/td>
 &lt;td>全平台&lt;/td>
-&lt;td>同时在多个分支上工作，无需 checkout 切换分支，每个分支都垂直显示，有自己的暂存区，并独立且同时地提交和暂存，支持拖拽调整分支结构，无需 rebase 改基底&lt;/td>
-&lt;td>偏协作与 PR 流程，轻量同步略显复杂&lt;/td>
+&lt;td>同时在多个虚拟分支上工作，无需 checkout 切换分支，每个分支都垂直显示，有自己的暂存区，并独立且同时地提交和暂存，支持拖拽调整分支结构，无需 rebase 改基底&lt;/td>
+&lt;td>必须先创建虚拟分支，再合并回主分支，轻量同步略显复杂&lt;/td>
 &lt;td>免费&lt;/td>
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
-&lt;h3 id="sourcetree">SourceTree&lt;/h3>
+&lt;p>总结：个人仓库要简洁，适合 ugit，团队协作和AI开发要防止误操作主分支，适合 GitButler。&lt;/p>
+&lt;h3 id="gitbutler">GitButler&lt;/h3>
+&lt;ol>
+&lt;li>连接github&lt;/li>
+&lt;/ol>
+&lt;p>settings -&amp;gt; Integrations -&amp;gt; 复制验证码github授权&lt;/p>
+&lt;ol start="2">
+&lt;li>添加仓库&lt;/li>
+&lt;/ol>
+&lt;p>github新建仓库 -&amp;gt; 创建main分支（GitButler依赖已有主分支） -&amp;gt; 本地&lt;code>git clone &amp;lt;仓库URL&amp;gt;&lt;/code> -&amp;gt; GitButler添加仓库&lt;/p>
+&lt;ol start="3">
+&lt;li>创建提交&lt;/li>
+&lt;/ol>
+&lt;p>创建虚拟分支New Branch -&amp;gt; 右键Add empty commit（合并提交：把一个提交拖动放在另一个提交上） -&amp;gt; Remote -&amp;gt; push -&amp;gt; github合并&lt;/p>
+&lt;h3 id="sourcetree过时">SourceTree（过时）&lt;/h3>
 &lt;ol>
 &lt;li>
 &lt;p>github头像 -&amp;gt; Settings -&amp;gt; Developer settings -&amp;gt; Personal access tokens -&amp;gt; 选择无限日期和全部权限 -&amp;gt; 复制密钥&lt;/p>
@@ -8691,13 +8713,12 @@ data-flex-basis="236px"
 &lt;/ol>
 &lt;ul>
 &lt;li>
-&lt;p>托管服务商:GitHub&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>首选协议:SSH&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>验证： Personal Access Token&lt;/p>
+&lt;p>配置&lt;/p>
+&lt;ul>
+&lt;li>托管服务商:GitHub&lt;/li>
+&lt;li>首选协议:SSH&lt;/li>
+&lt;li>验证： Personal Access Token&lt;/li>
+&lt;/ul>
 &lt;/li>
 &lt;li>
 &lt;p>clone远端仓库&lt;/p>
@@ -8771,10 +8792,11 @@ data-flex-basis="236px"
 &lt;li>subtree&lt;/li>
 &lt;/ul>
 &lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 将子仓库拉取到主仓库目录中
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree add --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">URL&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> &lt;span class="err">&amp;lt;&lt;/span>分支名&amp;gt; --squash
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># --prefix=子仓库在主仓库中的存放路径，根目录写子仓库文件夹名
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree add --prefix=&lt;span class="err">&amp;lt;&lt;/span>子仓库文件夹名&amp;gt; &lt;span class="err">&amp;lt;&lt;/span>子仓库URL&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">master&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> --squash
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># pull/push更新子仓库
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree pull --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">URL&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> &lt;span class="err">&amp;lt;&lt;/span>分支名&amp;gt; --squash
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 把子目录的修改历史单独提取为新分支（用于向原项目提 PR，而不是 push到 main）
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree pull --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">URL&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> &lt;span class="p">&amp;lt;&lt;/span>&lt;span class="nt">master&lt;/span>&lt;span class="p">&amp;gt;&lt;/span> --squash
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 把子目录的修改历史单独提取为新分支（用于向原项目提 PR，而不是 push到 master）
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git subtree split --prefix=&lt;span class="err">&amp;lt;&lt;/span>子目录路径&amp;gt; -b &lt;span class="err">&amp;lt;&lt;/span>新分支名&amp;gt;
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="历史整理">历史整理&lt;/h3>
 &lt;ul>
@@ -8877,10 +8899,26 @@ d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 24
 &lt;/span>
 &lt;p>绝对不要对公共分支做 Interactive Rebase：因为变基会生成全新的 Commit ID（哈希值），如果别人已经拉取了旧的历史，会导致团队协作出现严重的记录冲突。&lt;/p>
 &lt;/div>
-&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， main 有的新提交，以新的 main 基底
-&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase main feature
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 开发 feature 分支时， master 有的新提交，以新的 master 基底
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase master feature
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 合并提交：把多个&amp;#34;fix bug&amp;#34;提交合并成一个功能提交
 &lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git rebase -i HEAD~3
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;ul>
+&lt;li>版本回退&lt;/li>
+&lt;/ul>
+&lt;ol>
+&lt;li>
+&lt;p>备份&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>github 找到回退版本 Commit 的7位哈希值&lt;/p>
+&lt;/li>
+&lt;/ol>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-html" data-lang="html">&lt;span class="line">&lt;span class="cl"># 本地放弃所有历史并彻底回退到指定Commit
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git reset --hard [Commit的7位哈希值]
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"># 强制推送
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">git push -f origin master
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h3 id="upstream">upstream&lt;/h3>
 &lt;p>示例：公开仓库fork为私有仓库&lt;/p>
 &lt;ol>
